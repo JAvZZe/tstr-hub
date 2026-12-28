@@ -269,10 +269,9 @@ admin, adminfin, ai, blogs, certification, compliance, finance, fin, forums, ind
 
 ## 15. ROLLBACK PLAN (If Critical Issues)
 
-1. Re-add `tstr.directory` as primary custom domain in Cloudflare Pages
-2. Remove `tstrhub.com` from Pages custom domains
-3. `git revert <migration-commit> && git push origin main --force-with-lease`
-4. **Estimated time**: <15 minutes
+1. Restore `tstr.directory` as primary custom domain in Cloudflare Pages and remove `tstrhub.com`
+2. `git revert <migration-commit> && git push origin main`
+3. **Estimated time**: <15 minutes
 
 ---
 
