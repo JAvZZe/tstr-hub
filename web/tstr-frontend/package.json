@@ -10,6 +10,7 @@
     "install-hooks": "bash scripts/install-hooks.sh",
     "prebuild": "npm run lint && npm run verify",
     "build": "dotenv -- astro build",
+    "postbuild": "node scripts/fix-routes.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },

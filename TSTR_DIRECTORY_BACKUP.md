@@ -10,7 +10,7 @@
 
 | Domain | Registrar | Status | Expires | Notes |
 |--------|-----------|--------|---------|-------|
-| `tstr.directory` | Cloudflare | **NOT RENEWING** | ~Dec 2026 | Capture all settings NOW |
+| `tstr.directory` | Cloudflare | **Renewed 2027-12-28** | 2027-12-31 | Legacy domain; redirect to tstrhub.com |
 | `tstrhub.com` | Cloudflare | Active | 2027+ | Primary domain |
 | `testersourcing.help` | Cloudflare | Active | 2027+ | Cold outreach (kept independent) |
 | `tstr.site` | Cloudflare | Discarded | — | Old domain |
