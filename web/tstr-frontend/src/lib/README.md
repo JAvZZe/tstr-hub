@@ -45,7 +45,7 @@ import { CONTACTS, MAILTO_LINKS, getMailtoLink } from '../lib/contacts';
 3. ✅ **UPDATE** `contacts.ts` when changing email addresses
 4. ❌ **DON'T** create duplicate contact configs elsewhere
 
-**Current email**: Sales contacts route to `sales@mail.tstrhub.com`, all other contacts route to `support@mail.tstrhub.com`
+**Current email**: Human contacts route to `sales@tstrhub.com`, `support@tstrhub.com`, or `admin@tstrhub.com`; `enquiries@tstrhub.com` routes to `support@`. `mail.tstrhub.com` is Resend sending-only.
 
 ---
 

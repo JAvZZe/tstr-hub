@@ -14,7 +14,7 @@ import { BASE_URL } from '../../lib/config';
  * disappears. Captured demand is the sales proof.
  */
 
-const INTERNAL_RFQ_INBOX = 'sales@mail.tstrhub.com';
+const INTERNAL_RFQ_INBOX = 'sales@tstrhub.com';
 
 function escapeHtml(s: string): string {
   return s

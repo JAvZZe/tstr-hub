@@ -26,28 +26,36 @@
  * ❌ DON'T: Create duplicate content configs elsewhere
  *
  * CURRENT CONFIGURATION:
- * - All emails route to: support@mail.tstrhub.com
+ * - All emails route to: support@tstrhub.com
+ * - Updated: 2026-12-28 - Human mail uses @tstrhub.com; mail.tstrhub.com is Resend-only.
  * - Updated: 2025-11-19 - Added CONTENT section for disclaimers
  */
 
 export const CONTACTS = {
   // Sales inquiries (pricing plans, subscriptions)
-  sales: 'sales@mail.tstrhub.com',
+  sales: 'sales@tstrhub.com',
 
   // General support (account issues, technical help)
-  support: 'support@mail.tstrhub.com',
+  support: 'support@tstrhub.com',
 
   // Administrative inquiries
-  admin: 'admin@mail.tstrhub.com',
+  admin: 'admin@tstrhub.com',
 
   // Partnership opportunities (integrations, co-marketing)
-  partnerships: 'support@mail.tstrhub.com',
+  partnerships: 'admin@tstrhub.com',
 
-  // General enquiries (questions, feedback)
-  enquiries: 'support@mail.tstrhub.com',
+  // General enquiries (questions, feedback) - routes to support@
+  enquiries: 'enquiries@tstrhub.com',
 
   // Legal/compliance matters
-  legal: 'support@mail.tstrhub.com',
+  legal: 'admin@tstrhub.com',
+
+  // Optional aliases: create in Zoho, then uncomment if used
+  // clients: 'clients@tstrhub.com',
+  // press: 'press@tstrhub.com',
+  // billing: 'billing@tstrhub.com',
+  // partners: 'partners@tstrhub.com',
+  // careers: 'careers@tstrhub.com',
 } as const;
 
 /**

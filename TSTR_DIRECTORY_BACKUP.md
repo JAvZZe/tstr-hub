@@ -242,7 +242,7 @@ admin, adminfin, ai, blogs, certification, compliance, finance, fin, forums, ind
 |-----|-----|
 | `TSTR.directory` | `TSTR Hub` |
 | `tstr.directory` (URLs) | `tstrhub.com` |
-| `@tstr.directory` (emails) | `@mail.tstrhub.com` |
+| `@tstr.directory` (emails) | `@tstrhub.com` for human mail; `@mail.tstrhub.com` only for Resend outbound |
 | `BRAND_NAME` in SEO | `TSTR Hub` |
 
 ---
@@ -298,6 +298,46 @@ admin, adminfin, ai, blogs, certification, compliance, finance, fin, forums, ind
 3. **Centralize all domain references** in `src/lib/config.ts`
 4. **Email subdomain pattern**: `mail.<primary-domain>.com` for transactional
 5. **Document DNS before expiry** — this document is the template
+
+## 18. EMAIL AND SUBDOMAIN PLAN (2026-12-28)
+
+### 18.1 Zoho addresses
+
+| Address | Use | Routing |
+|---|---|---|
+| `alber@tstrhub.com` | Owner/main general business; replaces `alber@tstr.directory` | Owner mailbox |
+| `al@tstrhub.com` | TSTR-specific admin/owner; separate mailbox, not an alias | Owner mailbox |
+| `sales@tstrhub.com` | Quotes, orders, claims, payment proof | Sales mailbox |
+| `support@tstrhub.com` | Customer support/technical/general | Support mailbox |
+| `admin@tstrhub.com` | Admin/operations/partnerships/legal | Admin mailbox |
+| `fin@tstrhub.com` | Finance/billing/payments | Restricted finance mailbox |
+| `enquiries@tstrhub.com` | New customer enquiries / form front door | Route to `support@` |
+| `security@tstrhub.com` | Vulnerability/security reports | Owner/security |
+| `abuse@tstrhub.com` | Abuse/complaints | Security/owner |
+| `privacy@tstrhub.com` | POPIA/data/privacy requests | Owner/admin |
+| `postmaster@tstrhub.com` | Bounces/mail admin | Alias to `admin@` |
+
+Optional aliases: `clients@` (or alias support), `press@` (alias admin), `billing@` (alias fin), `partners@` (alias admin), `careers@` (only when hiring). Do not recreate all 27 legacy subdomains.
+
+### 18.2 Resend / sending
+
+- `mail.tstrhub.com` is Resend sending-only. No MX on `mail.tstrhub.com` for receiving.
+- From: `noreply@mail.tstrhub.com` for automated mail. Human replies should go to `alber@tstrhub.com`, `sales@tstrhub.com`, or `support@tstrhub.com`.
+- Code must not route human enquiries to `@mail.tstrhub.com`; that is a sending subdomain, not a mailbox.
+
+### 18.3 Subdomains
+
+- CV/jobseeking: `avz.tstrhub.com` is acceptable for a landing/PDF CV for now. Use lowercase; canonical to `avz.tstrhub.com`; separate Search Console property; no `tstrhub.com` canonical. Contact `alber@tstrhub.com` or a separate `alber@avz.tstrhub.com` mailbox if separation is required. A separate personal domain is better if this becomes a long-term personal brand/portfolio.
+- Health/LCHF: `lchf.tstrhub.com` is acceptable for early content; use lowercase, not `lcfh`. Separate Pages project, separate Search Console/analytics, newsletter from `news@lchf.tstrhub.com` or a separate domain, contact `alber@lchf.tstrhub.com` or `alber@tstrhub.com`. If it becomes an income asset or health-claim business, move to a separate domain. Standardise `lchf.tstr.directory` / `lcfh.tstr.directory` with 301s.
+- Each subdomain needs its own SPF/DKIM/DMARC (or clear subdomain policy). Do not share human mail with `mail.tstrhub.com`.
+- Use a separate Cloudflare Pages project per subdomain so content and routing stay separate; do not add them as custom domains to the main `tstr-hub` project unless the content is path-based.
+
+## 19. ROLLBACK FOR EMAIL/SUBDOMAIN CHANGES
+
+1. Keep old `tstr.directory` forwarding/aliases live until 60–90 days.
+2. If a new address is wrong, change the Zoho alias/routing; no site redeploy is needed.
+3. If a code email route is wrong, redeploy the previous commit; DNS changes are separate and slower.
+4. Do not remove `tstr.directory` or `testersourcing.help` until their redirects/dependencies are verified.
 
 ---
 

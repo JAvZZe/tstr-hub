@@ -258,7 +258,7 @@ export const createEFTPaymentEmail = (
         <p style="color: #4B5563; font-size: 14px; margin-top: 20px;">
           <strong>Next Steps:</strong><br>
           1. Make the transfer using the reference above.<br>
-          2. Email proof of payment to sales@mail.tstrhub.com.<br>
+          2. Email proof of payment to sales@tstrhub.com.<br>
           3. Your account will be upgraded once funds clear (usually 24-48 hours).
         </p>
       </div>
@@ -280,7 +280,7 @@ Branch Code: 250655
 SWIFT: FIRNZAJJ
 Reference: ${reference}
 
-Please email proof of payment to sales@mail.tstrhub.com. Your account will be upgraded once funds clear.`,
+Please email proof of payment to sales@tstrhub.com. Your account will be upgraded once funds clear.`,
 });
 
 export const createCryptoPaymentEmail = (
@@ -318,7 +318,7 @@ export const createCryptoPaymentEmail = (
         <p style="color: #4B5563; font-size: 14px; margin-top: 20px;">
           <strong>Next Steps:</strong><br>
           1. Send the Bitcoin payment to the address above.<br>
-          2. Email proof of payment or transaction hash to <a href="mailto:sales@mail.tstrhub.com">sales@mail.tstrhub.com</a>.<br>
+          2. Email proof of payment or transaction hash to <a href="mailto:sales@tstrhub.com">sales@tstrhub.com</a>.<br>
           3. Your account will be upgraded within 24 hours of 3 network confirmations.
         </p>
       </div>
@@ -335,7 +335,7 @@ Reference: ${reference}
 Bitcoin Wallet Address:
 ${walletAddress}
 
-Please email proof of payment or transaction hash to sales@mail.tstrhub.com. Your account will be upgraded once the transaction has 3 network confirmations.`,
+Please email proof of payment or transaction hash to sales@tstrhub.com. Your account will be upgraded once the transaction has 3 network confirmations.`,
 });
 
 export const createClaimStatusEmail = (
@@ -355,7 +355,7 @@ export const createClaimStatusEmail = (
           ${
             status === 'approved'
               ? `Your claim for <strong>${providerName}</strong> has been approved. Your listing is now marked as claimed and can be edited from your account.`
-              : `Your claim for <strong>${providerName}</strong> has been reviewed and cannot be approved at this time. Please contact sales@mail.tstrhub.com if you believe this is an error.`
+              : `Your claim for <strong>${providerName}</strong> has been reviewed and cannot be approved at this time. Please contact sales@tstrhub.com if you believe this is an error.`
           }
         </p>
         ${
@@ -376,6 +376,6 @@ export const createClaimStatusEmail = (
   text: `Your TSTR Hub claim for ${providerName} has been ${status}. ${
     status === 'approved'
       ? `You can now manage your listing at ${BASE_URL}/claim.`
-      : 'Please contact sales@mail.tstrhub.com if you have questions.'
+      : 'Please contact sales@tstrhub.com if you have questions.'
   }`,
 });

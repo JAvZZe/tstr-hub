@@ -4,12 +4,13 @@ import { requiredString, optionalString } from '../../lib/validate';
 
 // Routing map
 const EMAIL_ROUTING: Record<string, string> = {
-  quotation: 'sales@mail.tstrhub.com',
-  sales: 'sales@mail.tstrhub.com',
-  support: 'support@mail.tstrhub.com',
-  partnership: 'admin@mail.tstrhub.com',
-  general: 'admin@mail.tstrhub.com',
-  other: 'admin@mail.tstrhub.com',
+  quotation: 'sales@tstrhub.com',
+  sales: 'sales@tstrhub.com',
+  support: 'support@tstrhub.com',
+  enquiries: 'enquiries@tstrhub.com',
+  partnership: 'admin@tstrhub.com',
+  general: 'admin@tstrhub.com',
+  other: 'admin@tstrhub.com',
 };
 
 // Format inquiry type for display
@@ -81,7 +82,7 @@ export const POST: APIRoute = async ({ request }) => {
     const company = companyR;
     const message = messageR.data;
     // Get destination email
-    const toEmail = EMAIL_ROUTING[inquiryType] || 'admin@mail.tstrhub.com';
+    const toEmail = EMAIL_ROUTING[inquiryType] || 'support@tstrhub.com';
 
     // Create email template using the shared pattern
     const emailTemplate = createContactFormEmail(name, email, company, inquiryType, message);

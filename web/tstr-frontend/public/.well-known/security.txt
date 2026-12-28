@@ -1,7 +1,7 @@
 # Security Policy for tstrhub.com
 
 # Our security contact information
-Contact: mailto:security@mail.tstrhub.com
+Contact: mailto:security@tstrhub.com
 Contact: https://tstrhub.com/contact
 
 # Our security acknowledgments page (if we had one)
