@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { createClient } from '@supabase/supabase-js';
+import { BASE_URL } from '../../lib/config';
 
 export const prerender = false;
 
@@ -175,12 +176,12 @@ async function sendOutreachEmail(
   businessName: string,
   listingId: string
 ): Promise<{ success: boolean; error?: string }> {
-  const claimUrl = `https://tstr.directory/claim?listingId=${listingId}`;
+  const claimUrl = `${BASE_URL}/claim?listingId=${listingId}`;
 
   const html = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
 
@@ -188,7 +189,7 @@ async function sendOutreachEmail(
         <h2 style="color: #1F2937; margin-top: 0;">Your capabilities are getting noticed</h2>
         <p style="color: #4B5563; line-height: 1.6;">Hi ${businessName},</p>
         <p style="color: #4B5563; line-height: 1.6;">
-          Your testing services are listed on <a href="https://tstr.directory" style="color: #000080;">TSTR.directory</a> &mdash; the global directory for hydrogen and industrial testing labs.
+          Your testing services are listed on <a href="${BASE_URL}" style="color: #000080;">TSTR Hub</a> &mdash; the global directory for hydrogen and industrial testing labs.
           Potential customers are searching for services like yours right now.
         </p>
 
@@ -213,8 +214,8 @@ async function sendOutreachEmail(
       </div>
 
       <div style="text-align: center; color: #9CA3AF; font-size: 12px;">
-        <p>TSTR.directory &mdash; The global directory for testing services.</p>
-        <p>You're receiving this because your business is listed on our directory. <a href="https://tstr.directory/unsubscribe?listingId=${listingId}" style="color: #9CA3AF;">Unsubscribe</a></p>
+        <p>TSTR Hub &mdash; The global directory for testing services.</p>
+        <p>You're receiving this because your business is listed on our directory. <a href="${BASE_URL}/unsubscribe?listingId=${listingId}" style="color: #9CA3AF;">Unsubscribe</a></p>
       </div>
     </div>
   `;
@@ -227,11 +228,11 @@ async function sendOutreachEmail(
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: 'noreply@tstr.directory',
+        from: 'noreply@mail.tstrhub.com',
         to: email,
-        subject: `${businessName} \u2014 your TSTR.directory listing is getting views`,
+        subject: `${businessName} — your TSTR Hub listing is getting views`,
         html,
-        text: `Hi ${businessName},\n\nYour testing services are listed on TSTR.directory. Claim your listing to unlock lead notifications and a verified badge.\n\nClaim now: ${claimUrl}\n\nTSTR.directory \u2014 The global directory for testing services.`,
+        text: `Hi ${businessName},\n\nYour testing services are listed on TSTR Hub. Claim your listing to unlock lead notifications and a verified badge.\n\nClaim now: ${claimUrl}\n\nTSTR Hub — The global directory for testing services.`,
       }),
     });
 

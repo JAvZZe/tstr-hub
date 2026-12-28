@@ -207,7 +207,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       }
 
       // Notify admin
-      await sendEmail('sales@tstr.directory', {
+      await sendEmail('sales@mail.tstrhub.com', {
         subject: `New Claim: ${listing.name}`,
         html: `<p>A new claim was submitted for <strong>${listing.name}</strong> by ${claimData.contact_name} (${claimData.business_email}). ${domainVerified ? 'Auto-verified.' : 'Manual review required.'}</p>`,
         text: `New claim for ${listing.name} by ${claimData.contact_name} (${claimData.business_email}). ${domainVerified ? 'Auto-verified.' : 'Manual review required.'}`,
@@ -267,7 +267,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     }
 
     // Notify admin
-    await sendEmail('sales@tstr.directory', {
+    await sendEmail('sales@mail.tstrhub.com', {
       subject: `New Claim: ${claimData.provider_name}`,
       html: `<p>A new claim was submitted for <strong>${claimData.provider_name}</strong> by ${claimData.contact_name} (${claimData.business_email}). ${domainVerified ? 'Auto-verified.' : 'Manual review required.'}</p>`,
       text: `New claim for ${claimData.provider_name} by ${claimData.contact_name} (${claimData.business_email}). ${domainVerified ? 'Auto-verified.' : 'Manual review required.'}`,

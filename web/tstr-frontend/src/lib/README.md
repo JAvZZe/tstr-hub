@@ -9,11 +9,13 @@ This directory contains shared utilities and configurations for the TSTR.directo
 **Purpose**: Single source of truth for ALL contact email addresses across the site.
 
 **What it contains**:
+
 - `CONTACTS` object with all email addresses (sales, support, partnerships, etc.)
 - `getMailtoLink()` helper function for generating mailto: links
 - `MAILTO_LINKS` pre-configured mailto links for common actions
 
 **Why it exists**:
+
 - Change email address once, updates everywhere
 - Prevents hardcoded emails scattered across codebase
 - Type-safe email references (TypeScript autocomplete)
@@ -23,7 +25,7 @@ This directory contains shared utilities and configurations for the TSTR.directo
 
 ```astro
 ---
-import { CONTACTS, MAILTO_LINKS, getMailtoLink } from '../lib/contacts'
+import { CONTACTS, MAILTO_LINKS, getMailtoLink } from '../lib/contacts';
 ---
 
 <!-- Use pre-configured mailto link -->
@@ -33,18 +35,17 @@ import { CONTACTS, MAILTO_LINKS, getMailtoLink } from '../lib/contacts'
 <p>Contact us at {CONTACTS.support}</p>
 
 <!-- Create custom mailto link -->
-<a href={getMailtoLink('sales', 'Custom Subject', 'Email body text')}>
-  Custom Link
-</a>
+<a href={getMailtoLink('sales', 'Custom Subject', 'Email body text')}> Custom Link </a>
 ```
 
 **CRITICAL RULES**:
+
 1. ✅ **ALWAYS import from** `contacts.ts` when adding contact info
 2. ❌ **NEVER hardcode** email addresses like `mailto:email@example.com`
 3. ✅ **UPDATE** `contacts.ts` when changing email addresses
 4. ❌ **DON'T** create duplicate contact configs elsewhere
 
-**Current email**: Sales contacts route to `sales@tstr.directory`, all other contacts route to `support@tstr.directory`
+**Current email**: Sales contacts route to `sales@mail.tstrhub.com`, all other contacts route to `support@mail.tstrhub.com`
 
 ---
 
@@ -53,13 +54,12 @@ import { CONTACTS, MAILTO_LINKS, getMailtoLink } from '../lib/contacts'
 Server-side Supabase client for use in Astro page frontmatter.
 
 **Usage**:
+
 ```astro
 ---
-import { supabase } from '../lib/supabase'
+import { supabase } from '../lib/supabase';
 
-const { data, error } = await supabase
-  .from('listings')
-  .select('*')
+const { data, error } = await supabase.from('listings').select('*');
 ---
 ```
 
@@ -70,11 +70,12 @@ const { data, error } = await supabase
 Client-side Supabase client for use in browser scripts.
 
 **Usage**:
+
 ```typescript
-import { supabaseBrowser } from '../lib/supabase-browser'
+import { supabaseBrowser } from '../lib/supabase-browser';
 
 // In client-side script
-const { data } = await supabaseBrowser.auth.signIn({ email, password })
+const { data } = await supabaseBrowser.auth.signIn({ email, password });
 ```
 
 ---
@@ -91,5 +92,6 @@ When adding new shared utilities:
 ## Questions?
 
 See project documentation:
+
 - Main docs: `/TSTR.md`
 - Monetization: `/MONETIZATION_IMPLEMENTATION.md`

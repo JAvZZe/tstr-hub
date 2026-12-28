@@ -1,7 +1,7 @@
 ---
 // src/pages/cv.astro
 // CV/Resume site for Alber van Zyl — editorial/technical-docs aesthetic
-// Subdomain: cv.tstr.directory (maps to this route)
+// Subdomain: cv.tstrhub.com (maps to this route)
 
 import { BASE_URL } from '../lib/config';
 import '../styles/global.css';
@@ -11,7 +11,7 @@ import '../styles/global.css';
 
 const pageTitle = 'Alber van Zyl — Commodity Broker, TSTR Hub Founder, Deal Architect';
 const pageDescription =
-  'Commodity broker (Crescent Meridian), SA fuels/lubricants distribution, coal/gold/sulphur/lithium markets. Founder of TSTR.directory. Open to consulting, advisory, and brokerage roles.';
+  'Commodity broker (Crescent Meridian), SA fuels/lubricants distribution, coal/gold/sulphur/lithium markets. Founder of TSTR Hub. Open to consulting, advisory, and brokerage roles.';
 
 // JSON-LD Person schema
 const personSchema = {
@@ -23,7 +23,7 @@ const personSchema = {
   jobTitle: 'Commodity Broker & Founder',
   worksFor: [
     { '@type': 'Organization', name: 'Crescent Meridian' },
-    { '@type': 'Organization', name: 'TSTR.directory' },
+    { '@type': 'Organization', name: 'TSTR Hub' },
   ],
   knowsAbout: [
     'Commodity Trading',
@@ -531,7 +531,7 @@ const personSchema = {
         <div class="header-row">
           <div class="title-block">
             <h1>Alber van Zyl</h1>
-            <p class="lead">Commodity Broker · Deal Architect · TSTR.directory Founder</p>
+            <p class="lead">Commodity Broker · Deal Architect · TSTR Hub Founder</p>
             <p class="mono muted">
               Based in South Africa · Open to consulting, advisory & brokerage roles
             </p>
@@ -542,7 +542,7 @@ const personSchema = {
             <a href="https://www.linkedin.com/in/albervanzyl" target="_blank" rel="noopener"
               >LinkedIn</a
             >
-            <a href={BASE_URL} target="_blank" rel="noopener">TSTR.directory</a>
+            <a href={BASE_URL} target="_blank" rel="noopener">TSTR Hub</a>
             <a href="https://crescentmeridian.com" target="_blank" rel="noopener"
               >Crescent Meridian</a
             >
@@ -558,7 +558,7 @@ const personSchema = {
           sulphur, lithium, and fuels/lubricants distribution in Southern Africa. Founder of <a
             href={BASE_URL}
             target="_blank"
-            rel="noopener">TSTR.directory</a
+            rel="noopener">TSTR Hub</a
           > — a specialist testing services directory connecting buyers with ISO 17025 accredited laboratories
           worldwide. Built the platform end-to-end: Astro SSR + Supabase + Cloudflare Pages, zero to 786
           verified listings.
@@ -617,13 +617,13 @@ const personSchema = {
             </p>
           </article>
 
-          <!-- TSTR.directory -->
+          <!-- TSTR Hub -->
           <article class="exp-card">
             <div class="exp-meta">
               <span class="exp-tag">2024 — Present</span>
               <span class="exp-tag">SaaS / Marketplace</span>
             </div>
-            <h3>TSTR.directory</h3>
+            <h3>TSTR Hub</h3>
             <h4>Founder / Solo Operator</h4>
             <p class="small muted">Global (Remote)</p>
             <p>
@@ -700,7 +700,7 @@ const personSchema = {
         <h2>Selected Projects</h2>
         <div class="project-list">
           <article class="project-item">
-            <span class="project-name">TSTR.directory</span>
+            <span class="project-name">TSTR Hub</span>
             <span class="project-desc"
               >Specialist testing services directory — 786 verified labs, AI search, RFQ
               auto-matching, pay-per-lead model. Built solo on Cloudflare free tier.</span
@@ -780,7 +780,7 @@ const personSchema = {
               <option value="consulting">Commodity Consulting / Advisory</option>
               <option value="brokerage">Brokerage / Deal Execution</option>
               <option value="fulltime">Full-time Role (Commodity / Trading / BD)</option>
-              <option value="tstr">TSTR.directory Partnership / Investment</option>
+              <option value="tstr">TSTR Hub Partnership / Investment</option>
               <option value="due-diligence">Due Diligence / Verification Services</option>
               <option value="network">Network Introduction / Partner Access</option>
               <option value="other">Other</option>
@@ -809,7 +809,7 @@ const personSchema = {
           Alber van Zyl — <a href="mailto:alber@crescentmeridian.com">alber@crescentmeridian.com</a> —
           <a href="https://www.linkedin.com/in/albervanzyl" target="_blank" rel="noopener"
             >LinkedIn</a
-          > — <a href={BASE_URL} target="_blank" rel="noopener">TSTR.directory</a>
+          > — <a href={BASE_URL} target="_blank" rel="noopener">TSTR Hub</a>
         </p>
         <p class="small muted" style="margin-top: 0.5rem;">
           Built with Astro + Tailwind on Cloudflare Pages · <a

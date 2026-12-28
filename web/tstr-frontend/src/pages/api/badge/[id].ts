@@ -49,7 +49,7 @@ export const GET: APIRoute = async ({ params }) => {
   <rect x="1" y="1" width="198" height="34" rx="9" fill="rgba(255,255,255,0.08)"/>
   <text x="14" y="24" fill="${accentColor}" font-size="13" font-family="Arial, sans-serif" font-weight="bold">${icon}</text>
   <text x="30" y="24" fill="white" font-size="13" font-family="Arial, sans-serif" font-weight="bold">${label}</text>
-  <text x="14" y="40" fill="rgba(255,255,255,0.65)" font-size="9" font-family="Arial, sans-serif">tstr.directory</text>
+  <text x="14" y="40" fill="rgba(255,255,255,0.65)" font-size="9" font-family="Arial, sans-serif">tstrhub.com</text>
   <text x="186" y="40" fill="rgba(255,255,255,0.65)" font-size="9" font-family="Arial, sans-serif" text-anchor="end">Score: ${score}/100</text>
   <rect x="14" y="47" width="${barMaxWidth}" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
   <rect x="14" y="47" width="${barWidth}" height="6" rx="3" fill="${barColor}"/>

@@ -75,18 +75,18 @@ export const sendEmail = async (
 };
 
 export const createDraftSaveEmail = (resumeToken: string, expiresAt: string): EmailTemplate => ({
-  subject: 'Resume Your TSTR.directory Claim',
+  subject: 'Resume Your TSTR Hub Claim',
   html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
 
       <div style="background-color: #F9FAFB; padding: 30px; border-radius: 8px; margin-bottom: 30px;">
         <h2 style="color: #1F2937; margin-top: 0;">Resume Your Claim</h2>
         <p style="color: #4B5563; line-height: 1.6;">
-          You've saved a draft claim on TSTR.directory. Click the link below to resume where you left off:
+          You've saved a draft claim on TSTR Hub. Click the link below to resume where you left off:
         </p>
 
         <div style="text-align: center; margin: 30px 0;">
@@ -112,15 +112,15 @@ export const createDraftSaveEmail = (resumeToken: string, expiresAt: string): Em
       </div>
 
       <div style="text-align: center; color: #9CA3AF; font-size: 12px;">
-        <p>This is an automated message from TSTR.directory. Please do not reply to this email.</p>
+        <p>This is an automated message from TSTR Hub. Please do not reply to this email.</p>
       </div>
     </div>
   `,
-  text: `Resume your TSTR.directory claim: ${BASE_URL}/claim?resume=${resumeToken}
+  text: `Resume your TSTR Hub claim: ${BASE_URL}/claim?resume=${resumeToken}
 
 Expires: ${new Date(expiresAt).toLocaleDateString()}
 
-This is an automated message from TSTR.directory. If you didn't save this draft, you can safely ignore this email.`,
+This is an automated message from TSTR Hub. If you didn't save this draft, you can safely ignore this email.`,
 });
 
 export const createVerificationEmail = (
@@ -128,18 +128,18 @@ export const createVerificationEmail = (
   verificationToken: string,
   expiresAt: string
 ): EmailTemplate => ({
-  subject: 'Verify Your TSTR.directory Claim',
+  subject: 'Verify Your TSTR Hub Claim',
   html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
 
       <div style="background-color: #F9FAFB; padding: 30px; border-radius: 8px; margin-bottom: 30px;">
         <h2 style="color: #1F2937; margin-top: 0;">Verify Your Claim</h2>
         <p style="color: #4B5563; line-height: 1.6;">
-          A claim has been submitted for <strong>${providerName}</strong> on TSTR.directory.
+          A claim has been submitted for <strong>${providerName}</strong> on TSTR Hub.
           To verify ownership and complete the claim process, please use the verification code below:
         </p>
 
@@ -176,12 +176,12 @@ export const createVerificationEmail = (
       </div>
 
       <div style="text-align: center; color: #9CA3AF; font-size: 12px;">
-        <p>This is an automated message from TSTR.directory. Please do not reply to this email.</p>
+        <p>This is an automated message from TSTR Hub. Please do not reply to this email.</p>
         <p>If you didn't submit this claim, you can safely ignore this message.</p>
       </div>
     </div>
   `,
-  text: `Verify your TSTR.directory claim for ${providerName}
+  text: `Verify your TSTR Hub claim for ${providerName}
 
 Verification Code: ${verificationToken}
 
@@ -193,7 +193,7 @@ What happens next:
 3. You'll receive confirmation once approved
 4. Your listing will be marked as verified
 
-This is an automated message from TSTR.directory. If you didn't submit this claim, you can safely ignore this message.`,
+This is an automated message from TSTR Hub. If you didn't submit this claim, you can safely ignore this message.`,
 });
 
 export const generateVerificationToken = (): string => {
@@ -215,7 +215,7 @@ export const createEFTPaymentEmail = (
   html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
 
@@ -264,11 +264,11 @@ export const createEFTPaymentEmail = (
       </div>
 
       <div style="text-align: center; color: #9CA3AF; font-size: 12px;">
-        <p>This is an automated message from TSTR.directory. Please do not reply to this email.</p>
+        <p>This is an automated message from TSTR Hub. Please do not reply to this email.</p>
       </div>
     </div>
   `,
-  text: `Payment Instructions for TSTR.directory ${planName} Plan
+  text: `Payment Instructions for TSTR Hub ${planName} Plan
 
 Amount: ${amount}
 
@@ -293,7 +293,7 @@ export const createCryptoPaymentEmail = (
   html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
       <div style="background-color: #F9FAFB; padding: 30px; border-radius: 8px; margin-bottom: 30px;">
@@ -323,11 +323,11 @@ export const createCryptoPaymentEmail = (
         </p>
       </div>
       <div style="text-align: center; color: #9CA3AF; font-size: 12px;">
-        <p>This is an automated message from TSTR.directory. Please do not reply to this email.</p>
+        <p>This is an automated message from TSTR Hub. Please do not reply to this email.</p>
       </div>
     </div>
   `,
-  text: `Bitcoin Payment Instructions for TSTR.directory ${planName} Plan
+  text: `Bitcoin Payment Instructions for TSTR Hub ${planName} Plan
 
 Amount (USD): ${amount}
 Reference: ${reference}
@@ -342,11 +342,11 @@ export const createClaimStatusEmail = (
   providerName: string,
   status: 'approved' | 'rejected'
 ): EmailTemplate => ({
-  subject: `Your TSTR.directory Claim: ${status === 'approved' ? 'Approved' : 'Update'}`,
+  subject: `Your TSTR Hub Claim: ${status === 'approved' ? 'Approved' : 'Update'}`,
   html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #000080; margin: 0;">TSTR.directory</h1>
+        <h1 style="color: #000080; margin: 0;">TSTR Hub</h1>
         <p style="color: #6B7280; margin: 5px 0;">Testing Services Directory</p>
       </div>
       <div style="background-color: #F9FAFB; padding: 30px; border-radius: 8px;">
@@ -369,11 +369,11 @@ export const createClaimStatusEmail = (
         }
       </div>
       <div style="text-align: center; color: #9CA3AF; font-size: 12px; margin-top: 20px;">
-        <p>This is an automated message from TSTR.directory. Please do not reply.</p>
+        <p>This is an automated message from TSTR Hub. Please do not reply.</p>
       </div>
     </div>
   `,
-  text: `Your TSTR.directory claim for ${providerName} has been ${status}. ${
+  text: `Your TSTR Hub claim for ${providerName} has been ${status}. ${
     status === 'approved'
       ? `You can now manage your listing at ${BASE_URL}/claim.`
       : 'Please contact sales@mail.tstrhub.com if you have questions.'

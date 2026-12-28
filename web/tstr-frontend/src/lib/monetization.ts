@@ -1,5 +1,5 @@
 /**
- * Monetization Library — TSTR.directory
+ * Monetization Library — TSTR Hub
  * Centralized logic for feature gating based on subscription tiers and listing data.
  */
 

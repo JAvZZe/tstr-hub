@@ -30,7 +30,7 @@ const { data: listings } = await supabase
 ---
 
 <BaseLayout
-  title={`${standard.code} Testing Labs | TSTR.directory`}
+  title={`${standard.code} Testing Labs | TSTR Hub`}
   description={standard.description || `Find laboratories certified for ${standard.code} testing.`}
 >
   <SeoJsonLd
@@ -44,7 +44,7 @@ const { data: listings } = await supabase
       url: `${BASE_URL}/standards/${standard.slug}`,
       inDefinedTermSet: {
         '@type': 'DefinedTermSet',
-        name: 'TSTR.directory Testing Standards',
+        name: 'TSTR Hub Testing Standards',
       },
     }}
   />

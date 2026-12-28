@@ -1,5 +1,5 @@
 ---
-// Europe PSEO Landing Page — TSTR.directory
+// Europe PSEO Landing Page — TSTR Hub
 // Targets: European testing laboratories (ISO 17025, UKAS, DAkkS, COFRAC, RvA, ACCREDIA, ENAC)
 // Strategic intent: Capture high-intent European search traffic for testing services
 
@@ -35,7 +35,8 @@ const { data: euStandards, error: standardsError } = await supabase
 // Fetch lab data
 const { data: labsData, error: labsError } = await supabase
   .from('listings')
-  .select(`
+  .select(
+    `
     id,
     business_name,
     slug,
@@ -48,7 +49,8 @@ const { data: labsData, error: labsError } = await supabase
     longitude,
     listing_categories!inner (category:category_id!inner (name, slug)),
     listing_capabilities!inner (verified, standard_id)
-  `)
+  `
+  )
   .in('id', PRIMARY_LAB_IDS);
 
 const matrixLabs =
@@ -65,13 +67,13 @@ const pageDescription = formatDescription(
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription}>
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
     <!-- Hero -->
-    <div class="text-center mb-16">
+    <div class="mb-16 text-center">
       <h1 class="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
         European Testing Laboratories
       </h1>
-      <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+      <p class="mx-auto mt-4 max-w-3xl text-xl text-gray-600">
         Compare accredited testing labs across Europe. ISO 17025, UKAS, DAkkS, COFRAC, RvA,
         ACCREDIA, and ENAC certified. Find the right partner for your testing needs.
       </p>
@@ -81,25 +83,27 @@ const pageDescription = formatDescription(
     <TrustBadge client:load />
 
     <!-- Standard Matrix -->
-    {euStandards && euStandards.length > 0 && (
-      <section class="mb-16">
-        <h2 class="text-2xl font-bold text-gray-900 mb-8">By Testing Standard</h2>
-        <StandardMatrix labs={matrixLabs} standards={euStandards} client:load />
-      </section>
-    )}
+    {
+      euStandards && euStandards.length > 0 && (
+        <section class="mb-16">
+          <h2 class="mb-8 text-2xl font-bold text-gray-900">By Testing Standard</h2>
+          <StandardMatrix labs={matrixLabs} standards={euStandards} client:load />
+        </section>
+      )
+    }
 
     <!-- Lab Map -->
     <section class="mb-16">
-      <h2 class="text-2xl font-bold text-gray-900 mb-8">Labs Across Europe</h2>
+      <h2 class="mb-8 text-2xl font-bold text-gray-900">Labs Across Europe</h2>
       <StaticLabMap labs={labsData || []} client:load />
     </section>
 
     <!-- RFQ CTA -->
-    <section class="bg-blue-50 rounded-2xl p-8 text-center">
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Need Testing Results Fast?</h2>
-      <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
-        Submit a Request for Quote (RFQ) and we'll forward it to the right European lab.
-        No direct contact — we facilitate, you receive competitive responses.
+    <section class="rounded-2xl bg-blue-50 p-8 text-center">
+      <h2 class="mb-4 text-2xl font-bold text-gray-900">Need Testing Results Fast?</h2>
+      <p class="mx-auto mb-6 max-w-2xl text-gray-600">
+        Submit a Request for Quote (RFQ) and we'll forward it to the right European lab. No direct
+        contact — we facilitate, you receive competitive responses.
       </p>
       <ContactLabModal client:load />
     </section>

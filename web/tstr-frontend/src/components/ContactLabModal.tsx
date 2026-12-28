@@ -25,7 +25,7 @@ export default function ContactLabModal({
     industry: preferredIndustry || '',
     role: '',
     message: listingId
-      ? `Hi ${labName},\n\nI found your facility on TSTR.directory and am interested in your ${preferredStandard ? preferredStandard + ' ' : ''}testing services.\n\nPlease provide a quote or technical contact for further discussion.\n\nThank you.`
+      ? `Hi ${labName},\n\nI found your facility on TSTR Hub and am interested in your ${preferredStandard ? preferredStandard + ' ' : ''}testing services.\n\nPlease provide a quote or technical contact for further discussion.\n\nThank you.`
       : `Hi TSTR Team,\n\nI am looking for a qualified laboratory for ${preferredStandard ? preferredStandard + ' ' : 'technical'} testing within the ${preferredIndustry ? preferredIndustry : ''} industry.\n\nPlease help me identify verified facilities that meet these requirements.\n\nThank you.`,
   });
 

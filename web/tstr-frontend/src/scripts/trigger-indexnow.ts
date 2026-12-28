@@ -52,7 +52,7 @@ async function run() {
   // Use local server for dev, or the production site
   const baseUrl =
     process.env.NODE_ENV === 'production'
-      ? 'https://tstr.directory'
+      ? 'https://tstrhub.com'
       : process.env.APP_URL || 'http://localhost:4321';
 
   console.log(`🌍 Using Base URL for ping: ${baseUrl}`);

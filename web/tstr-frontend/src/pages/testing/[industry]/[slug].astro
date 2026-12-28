@@ -128,7 +128,7 @@ const faqItems = [
     "name": `How many ${standardName} labs are listed in ${regionDisplay}?`,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": `${pageData?.length || 0} ${categoryName} laboratories in ${regionDisplay} list ${standardName} capability on TSTR.directory. Confirm current scope with the laboratory before you order.`
+      "text": `${pageData?.length || 0} ${categoryName} laboratories in ${regionDisplay} list ${standardName} capability on TSTR Hub. Confirm current scope with the laboratory before you order.`
     }
   }
 ];
@@ -176,7 +176,7 @@ const schema = {
           <span class="mx-3 text-slate-700">/</span>
           <span class="text-blue-500">{regionDisplay}</span>
         </nav>
-        
+
         <div class="max-w-5xl">
             <div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-600/10 border border-blue-500/20 rounded-full text-blue-400 text-[10px] font-black uppercase tracking-[0.3em] mb-10 shadow-[0_0_20px_rgba(79,70,229,0.1)]">
                 <span class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></span>
@@ -232,13 +232,13 @@ const schema = {
                   </div>
                 </div>
               </div>
-              
+
               <div class="flex flex-col sm:flex-row lg:flex-col gap-4 w-full lg:w-72 shrink-0">
                 <a href={`/company/${listing.slug}`} class="flex-1 text-center px-8 py-5 bg-white text-black rounded-2xl font-black hover:bg-slate-200 transition-all uppercase text-sm tracking-widest shadow-[0_0_20px_rgba(255,255,255,0.1)]">
                   Explore Profile
                 </a>
-                <a 
-                  href={`/company/${listing.slug}#rfq?standard=${standardName}&msg=${encodeURIComponent(`Hi ${listing.business_name},\n\nI found your facility on TSTR.directory and am interested in your ${standardName} testing services for the ${categoryName} industry in ${regionDisplay}.\n\nPlease provide a quote or technical contact for further discussion.\n\nThank you.`)}`} 
+                <a
+                  href={`/company/${listing.slug}#rfq?standard=${standardName}&msg=${encodeURIComponent(`Hi ${listing.business_name},\n\nI found your facility on TSTR Hub and am interested in your ${standardName} testing services for the ${categoryName} industry in ${regionDisplay}.\n\nPlease provide a quote or technical contact for further discussion.\n\nThank you.`)}`}
                   class="flex-1 text-center px-8 py-5 border-2 border-indigo-500/50 text-indigo-400 hover:text-white hover:bg-indigo-600 hover:border-indigo-600 rounded-2xl font-black transition-all uppercase text-sm tracking-widest"
                 >
                   Request Quote
@@ -289,13 +289,13 @@ const schema = {
                 <span class="w-4 h-4 rounded-full bg-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.5)]"></span>
                 Standard Intelligence
               </h2>
-              
+
               <div class="space-y-12">
                   <div class="relative pl-8 border-l-2 border-emerald-500/20">
                       <h3 class="text-xl font-black text-white mb-4 uppercase tracking-widest text-emerald-400">Technical Context</h3>
                       <p class="text-slate-400 text-lg leading-relaxed font-light">{stdDescription}</p>
                   </div>
-                  
+
                   <div class="relative pl-8 border-l-2 border-blue-500/20">
                       <h3 class="text-xl font-black text-white mb-4 uppercase tracking-widest text-blue-400">Regional Advantage</h3>
                       <p class="text-slate-400 text-lg leading-relaxed font-light italic">
@@ -339,7 +339,7 @@ const schema = {
                     <h3 class="text-xl font-black text-white mb-6 uppercase italic">Related Hubs</h3>
                     <div class="flex flex-col gap-3">
                         {uniqueRegions.map(region => (
-                            <a 
+                            <a
                                 href={`/testing/${industry}/${standardSlug}-in-${region.toLowerCase().replace(/\s+/g, '-')}`}
                                 class="px-5 py-3 bg-white/5 border border-white/10 rounded-2xl text-slate-400 font-medium hover:text-blue-400 hover:border-blue-500/40 transition-all text-xs flex justify-between items-center group"
                             >
@@ -389,8 +389,8 @@ const schema = {
           </div>
       </section>
 
-    <ContactLabModal 
-      client:load 
+    <ContactLabModal
+      client:load
       preferredStandard={standardName}
       preferredIndustry={industry}
     />

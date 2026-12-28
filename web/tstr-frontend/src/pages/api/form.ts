@@ -2,12 +2,12 @@ import type { APIRoute } from 'astro';
 import { sendEmail, type EmailTemplate } from '../../lib/email';
 
 /**
- * Unified form handler for TSTR.directory.
+ * Unified form handler for TSTR Hub.
  *
  * Replaces /api/claim, /api/contact, /api/submit, and RFQ with one endpoint.
  * - Validates required fields per form type
  * - Logs to form_submissions (backup if email fails)
- * - Forwards fully-contextualized email to al@tstr.directory
+ * - Forwards fully-contextualized email to al@tstrhub.com
  * - Returns form-specific confirmation to user
  *
  * Each form page keeps its own design, fields, and confirmation message.
@@ -113,7 +113,7 @@ ${fields}
   </table>
   <h3 style="color:#333;margin-bottom:8px">Form Fields</h3>
   <table style="font-size:13px;border-collapse:collapse;background:#f9fafb;border-radius:8px;padding:12px">${rows}</table>
-  <p style="margin-top:20px;font-size:12px;color:#999;text-align:center">TSTR.directory Unified Form Handler</p>
+  <p style="margin-top:20px;font-size:12px;color:#999;text-align:center">TSTR Hub Unified Form Handler</p>
 </div>`;
 
   return { subject: buildSubject(type, body), html, text };
@@ -204,7 +204,7 @@ export const POST: APIRoute = async ({ request }) => {
   const template = buildEmail(formType, body, meta);
   let emailSent = false;
   try {
-    const result = await sendEmail('al@tstr.directory', template);
+    const result = await sendEmail('al@tstrhub.com', template);
     emailSent = result.success;
   } catch (e) {
     console.error('Email send failed:', e);

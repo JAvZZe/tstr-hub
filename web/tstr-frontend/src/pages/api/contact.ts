@@ -4,12 +4,12 @@ import { requiredString, optionalString } from '../../lib/validate';
 
 // Routing map
 const EMAIL_ROUTING: Record<string, string> = {
-  quotation: 'sales@tstr.directory',
-  sales: 'sales@tstr.directory',
-  support: 'support@tstr.directory',
-  partnership: 'admin@tstr.directory',
-  general: 'admin@tstr.directory',
-  other: 'admin@tstr.directory',
+  quotation: 'sales@mail.tstrhub.com',
+  sales: 'sales@mail.tstrhub.com',
+  support: 'support@mail.tstrhub.com',
+  partnership: 'admin@mail.tstrhub.com',
+  general: 'admin@mail.tstrhub.com',
+  other: 'admin@mail.tstrhub.com',
 };
 
 // Format inquiry type for display
@@ -44,7 +44,7 @@ function createContactFormEmail(
             <p><strong>Message:</strong></p>
             <p style="white-space: pre-wrap;">${message}</p>
           </div>
-          <p style="margin-top: 20px; font-size: 12px; color: #666; text-align: center;">Sent from TSTR.directory Contact Form</p>
+          <p style="margin-top: 20px; font-size: 12px; color: #666; text-align: center;">Sent from TSTR Hub Contact Form</p>
         </div>
       `,
     text: `New Contact Form Submission\n\nType: ${TYPE_LABELS[inquiryType] || inquiryType}\nName: ${name}\nEmail: ${email}\nCompany: ${company || 'Not provided'}\n\nMessage:\n${message}`,
@@ -81,7 +81,7 @@ export const POST: APIRoute = async ({ request }) => {
     const company = companyR;
     const message = messageR.data;
     // Get destination email
-    const toEmail = EMAIL_ROUTING[inquiryType] || 'admin@tstr.directory';
+    const toEmail = EMAIL_ROUTING[inquiryType] || 'admin@mail.tstrhub.com';
 
     // Create email template using the shared pattern
     const emailTemplate = createContactFormEmail(name, email, company, inquiryType, message);

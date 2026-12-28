@@ -214,7 +214,7 @@ const locationParts = [
 const pageTitle = formatTitle([listing.business_name, ...locationParts]);
 const pageDescription = formatDescription(
   listing.description ||
-    `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory listed on TSTR.directory. See its scope, location, and how to request a quote.`
+    `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory listed on TSTR Hub. See its scope, location, and how to request a quote.`
 );
 ---
 
@@ -229,7 +229,7 @@ const pageDescription = formatDescription(
           name: listing.business_name,
           description:
             listing.description ||
-            `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory listed on TSTR.directory.`,
+            `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory listed on TSTR Hub.`,
           url: `${BASE_URL}/listing/${listing.slug}`,
           areaServed: listing.location?.name || listing.region || 'Worldwide',
           knowsAbout: listing.category?.name || 'Specialist Testing Services',
@@ -254,7 +254,7 @@ const pageDescription = formatDescription(
               name: `What testing services does ${listing.business_name} offer?`,
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory. ${listing.description || 'Its TSTR.directory profile shows the scopes and standards it has supplied, its location, and how to request a quote.'}`,
+                text: `${listing.business_name} is a ${listing.category?.name || 'testing'} laboratory. ${listing.description || 'Its TSTR Hub profile shows the scopes and standards it has supplied, its location, and how to request a quote.'}`,
               },
             },
             {
@@ -262,7 +262,7 @@ const pageDescription = formatDescription(
               name: "How do I verify a lab's ISO 17025 accreditation scope?",
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'ISO/IEC 17025 is the international standard for the competence of testing and calibration laboratories. Where a lab has supplied its accredited scopes, TSTR.directory lists them. Always confirm the current scope certificate with the lab or the body that accredited it before you place an order.',
+                text: 'ISO/IEC 17025 is the international standard for the competence of testing and calibration laboratories. Where a lab has supplied its accredited scopes, TSTR Hub lists them. Always confirm the current scope certificate with the lab or the body that accredited it before you place an order.',
               },
             },
             {
@@ -274,9 +274,9 @@ const pageDescription = formatDescription(
             },
             {
               '@type': 'Question',
-              name: 'Can a buyer search TSTR.directory by specific standard and parameters?',
+              name: 'Can a buyer search TSTR Hub by specific standard and parameters?',
               acceptedAnswer: {
-                text: 'Yes. TSTR.directory lets buyers filter laboratories by standard (e.g. ASTM F519) and, where a lab populates its scope, by parameters such as test method, pressure, and temperature. You can then request a quote from the listing.',
+                text: 'Yes. TSTR Hub lets buyers filter laboratories by standard (e.g. ASTM F519) and, where a lab populates its scope, by parameters such as test method, pressure, and temperature. You can then request a quote from the listing.',
               },
             },
           ],
@@ -394,9 +394,9 @@ const pageDescription = formatDescription(
           <p class="text-lg leading-relaxed text-gray-200">
             <span class="font-bold text-white">{listing.business_name}</span> is a
             {listing.category?.name?.toLowerCase() || 'specialist testing'} laboratory
-            {listing.verified ? 'accredited to ISO/IEC 17025' : 'listed on TSTR.directory'} and reachable
-            for quotes directly from this profile. Buyers use TSTR.directory to compare accredited scopes,
-            verify certifications, and request testing by standard and parameter.
+            {listing.verified ? 'accredited to ISO/IEC 17025' : 'listed on TSTR Hub'} and reachable for
+            quotes directly from this profile. Buyers use TSTR Hub to compare accredited scopes, verify
+            certifications, and request testing by standard and parameter.
           </p>
         </div>
 

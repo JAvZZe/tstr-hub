@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { BASE_URL } from '../../../lib/config';
 
 export const POST: APIRoute = async ({ request }) => {
   try {
@@ -10,7 +11,7 @@ export const POST: APIRoute = async ({ request }) => {
       });
     }
 
-    const host = 'tstr.directory';
+    const host = 'tstrhub.com';
     const key = 'ecdafe54e05b458897c8d990867d9342';
 
     const payload = {

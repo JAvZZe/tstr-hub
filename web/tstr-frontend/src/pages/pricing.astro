@@ -1,5 +1,5 @@
 ---
-// Pricing page for TSTR.directory
+// Pricing page for TSTR Hub
 // No Stripe integration yet - manual sales via contact form
 import { MAILTO_LINKS, CONTACTS, getMailtoLink } from '../lib/contacts';
 import Footer from '../components/Footer.astro';
@@ -802,434 +802,451 @@ import Footer from '../components/Footer.astro';
           you. Upgrade to Professional to show your contact information and start receiving inquiries
           today.
         </p>
-        </p>
-      </div>
-
-      <div class="verification-section"
-        style="background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 2rem; margin: 3rem 0; border-radius: 0 12px 12px 0;">
-        <h3>🔒 Trust & Verification</h3>
-        <p>
-          TSTR does not independently verify laboratory certifications, accreditations, or
-          credentials. Listings are provided as submitted by laboratories themselves. Please
-          confirm any certifications directly with the laboratory before engaging their services.
-        </p>
-      </div>
-
-      <!-- Feature Comparison Table -->
-      <div class="comparison-section">
-        <h2>Feature Comparison</h2>
-        <table class="comparison-table">
-          <thead>
-            <tr>
-              <th>Feature</th>
-              <th>Free</th>
-              <th>Professional</th>
-              <th>Premium</th>
-              <th>Enterprise</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Directory listing</td>
-              <td class="check">✓</td>
-              <td class="check">✓</td>
-              <td class="check">✓</td>
-              <td class="check">✓</td>
-            </tr>
-            <tr>
-              <td>Contact info displayed</td>
-              <td class="cross">✗</td>
-              <td class="check">✓</td>
-              <td class="check">✓</td>
-              <td class="check">✓</td>
-            </tr>
-            <tr>
-              <td>Case studies</td>
-              <td>0</td>
-              <td>3</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td>Profile analytics</td>
-              <td class="cross">✗</td>
-              <td>Basic</td>
-              <td>Advanced</td>
-              <td>API Access</td>
-            </tr>
-            <tr>
-              <td>Search ranking</td>
-              <td>Standard</td>
-              <td>Standard</td>
-              <td><strong>Priority (Top 3)</strong></td>
-              <td><strong>Exclusive</strong></td>
-            </tr>
-            <tr>
-              <td>Lead notifications</td>
-              <td class="cross">✗</td>
-              <td>Daily email</td>
-              <td><strong>Real-time alerts</strong></td>
-              <td><strong>Real-time + CRM</strong></td>
-            </tr>
-            <tr>
-              <td>RFQ access</td>
-              <td class="cross">✗</td>
-              <td>Standard</td>
-              <td><strong>48hr early access</strong></td>
-              <td><strong>Exclusive delivery</strong></td>
-            </tr>
-            <tr>
-              <td>Support</td>
-              <td>Community</td>
-              <td>Email</td>Priority email</tr
-            >
-            <td><strong>Dedicated manager</strong></td>
-          </tbody>
-        </table>
       </div>
     </main>
 
-    <!-- FAQ Section -->
-    <div class="faq-section">
-      <h2>Frequently Asked Questions</h2>
-
-      <div class="faq-item">
-        <h3>How do I claim my free listing?</h3>
-        <p>
-          If you're already listed in our directory, you can claim your listing by <a
-            href="/contact?inquiry=support&subject=Claim%20My%20Listing">contacting us</a
-          > with your company name and verification details. If you're not listed yet, submit your lab
-          via our <a href="/submit">submission form</a> - it's completely free!
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>Can I upgrade or downgrade my plan?</h3>
-        <p>
-          Yes! You can upgrade to a higher tier at any time. <a
-            href="/contact?inquiry=sales&subject=Plan%20Upgrade">Contact our sales team</a
-          > to discuss plan changes. Downgrades take effect at the end of your current billing cycle.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>What payment methods do you accept?</h3>
-        <p>
-          We accept PayPal (instant online payments), bank transfers (EFT), Bitcoin cryptocurrency,
-          company checks, and major credit cards. PayPal subscriptions are processed instantly. For
-          EFT and Bitcoin payments, <a href="/contact?inquiry=sales&subject=Payment%20Arrangements"
-            >contact our sales team</a
-          > to arrange payment details and account setup. Enterprise clients can arrange custom payment
-          terms including annual billing with discounts.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>Do you offer annual billing?</h3>
-        <p>
-          Yes! Pay annually and save 2 months (17% discount). <a
-            href="/contact?inquiry=sales&subject=Annual%20Billing">Contact our sales team</a
-          > for annual billing options.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>What is category exclusivity (Enterprise)?</h3>
-        <p>
-          Category exclusivity means your lab is the only one displayed when buyers search for your
-          specific testing type in your region. This premium feature ensures 100% of relevant leads
-          come to you. <a href="/contact?inquiry=sales&subject=Category%20Exclusivity">Contact us</a
-          > to discuss availability for your category.
-        </p>
-      </div>
-
-      <div class="faq-item">
-        <h3>How do lead notifications work?</h3>
-        <p>
-          When a buyer submits a Request for Quote (RFQ) matching your capabilities, Premium
-          subscribers receive instant email alerts. Professional subscribers receive daily digest
-          emails. You can then respond directly to the buyer through our platform.
-        </p>
-      </div>
-
+    <div
+      class="verification-section"
+      style="background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 2rem; margin: 3rem 0; border-radius: 0 12px 12px 0;"
+    >
+      <h3>🔒 Trust & Verification</h3>
+      <p>
+        TSTR does not independently verify laboratory certifications, accreditations, or
+        credentials. Listings are provided as submitted by laboratories themselves. Please confirm
+        any certifications directly with the laboratory before engaging their services.
+      </p>
     </div>
 
-    <div class="guarantee-section" style="text-align: center; margin-top: 3rem;">
-      <h3>Ready to Grow Your Testing Business?</h3>
-      <p style="margin-bottom: 1.5rem;">
-        Join testing laboratories already generating qualified leads through TSTR Hub.
-      </p>
-      <a
-        href="/contact?inquiry=sales&subject=Pricing%20Plan%20Inquiry"
-        class="cta-button"
-        style="display: inline-block; width: auto; padding: 1rem 3rem;">Contact Sales Team</a
-      >
+    <!-- Feature Comparison Table -->
+    <div class="comparison-section">
+      <h2>Feature Comparison</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Free</th>
+            <th>Professional</th>
+            <th>Premium</th>
+            <th>Enterprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Directory listing</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Contact info displayed</td>
+            <td class="cross">✗</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Case studies</td>
+            <td>0</td>
+            <td>3</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Profile analytics</td>
+            <td class="cross">✗</td>
+            <td>Basic</td>
+            <td>Advanced</td>
+            <td>API Access</td>
+          </tr>
+          <tr>
+            <td>Search ranking</td>
+            <td>Standard</td>
+            <td>Standard</td>
+            <td><strong>Priority (Top 3)</strong></td>
+            <td><strong>Exclusive</strong></td>
+          </tr>
+          <tr>
+            <td>Lead notifications</td>
+            <td class="cross">✗</td>
+            <td>Daily email</td>
+            <td><strong>Real-time alerts</strong></td>
+            <td><strong>Real-time + CRM</strong></td>
+          </tr>
+          <tr>
+            <td>RFQ access</td>
+            <td class="cross">✗</td>
+            <td>Standard</td>
+            <td><strong>48hr early access</strong></td>
+            <td><strong>Exclusive delivery</strong></td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Community</td>
+            <td>Email</td>Priority email</tr
+          >
+          <td><strong>Dedicated manager</strong></td>
+        </tbody>
+      </table>
     </div>
   </body>
 
-  <Footer />
+  <!-- FAQ Section -->
+  <div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
 
-  <!-- EFT Payment Modal -->
-  <dialog id="eft-modal" class="modal">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h2>Bank Transfer Details</h2>
-        <button class="close-modal">&times;</button>
+    <div class="faq-item">
+      <h3>How do I claim my free listing?</h3>
+      <p>
+        If you're already listed in our directory, you can claim your listing by <a
+          href="/contact?inquiry=support&subject=Claim%20My%20Listing">contacting us</a
+        > with your company name and verification details. If you're not listed yet, submit your lab via
+        our <a href="/submit">submission form</a> - it's completely free!
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Can I upgrade or downgrade my plan?</h3>
+      <p>
+        Yes! You can upgrade to a higher tier at any time. <a
+          href="/contact?inquiry=sales&subject=Plan%20Upgrade">Contact our sales team</a
+        > to discuss plan changes. Downgrades take effect at the end of your current billing cycle.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What payment methods do you accept?</h3>
+      <p>
+        We accept PayPal (instant online payments), bank transfers (EFT), Bitcoin cryptocurrency,
+        company checks, and major credit cards. PayPal subscriptions are processed instantly. For
+        EFT and Bitcoin payments, <a href="/contact?inquiry=sales&subject=Payment%20Arrangements"
+          >contact our sales team</a
+        > to arrange payment details and account setup. Enterprise clients can arrange custom payment
+        terms including annual billing with discounts.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Do you offer annual billing?</h3>
+      <p>
+        Yes! Pay annually and save 2 months (17% discount). <a
+          href="/contact?inquiry=sales&subject=Annual%20Billing">Contact our sales team</a
+        > for annual billing options.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What is category exclusivity (Enterprise)?</h3>
+      <p>
+        Category exclusivity means your lab is the only one displayed when buyers search for your
+        specific testing type in your region. This premium feature ensures 100% of relevant leads
+        come to you. <a href="/contact?inquiry=sales&subject=Category%20Exclusivity">Contact us</a> to
+        discuss availability for your category.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How do lead notifications work?</h3>
+      <p>
+        When a buyer submits a Request for Quote (RFQ) matching your capabilities, Premium
+        subscribers receive instant email alerts. Professional subscribers receive daily digest
+        emails. You can then respond directly to the buyer through our platform.
+      </p>
+    </div>
+  </div>
+
+  <div class="guarantee-section" style="text-align: center; margin-top: 3rem;">
+    <h3>Ready to Grow Your Testing Business?</h3>
+    <p style="margin-bottom: 1.5rem;">
+      Join testing laboratories already generating qualified leads through TSTR Hub.
+    </p>
+    <a
+      href="/contact?inquiry=sales&subject=Pricing%20Plan%20Inquiry"
+      class="cta-button"
+      style="display: inline-block; width: auto; padding: 1rem 3rem;">Contact Sales Team</a
+    >
+  </div>
+</html>
+
+<Footer />
+
+<!-- EFT Payment Modal -->
+<dialog id="eft-modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Bank Transfer Details</h2>
+      <button class="close-modal">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="success-icon">✓</div>
+      <p class="instruction-text">
+        Thank you for choosing the <strong id="eft-plan-name">Professional</strong> plan. Please use the
+        details below to complete your payment.
+      </p>
+      <p class="email-note">Please follow the steps below to finalize your upgrade.</p>
+
+      <div class="bank-details-card">
+        <div class="detail-row">
+          <span class="label">Bank Name:</span>
+          <span class="value">First Business Zero</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Account Type:</span>
+          <span class="value">Current Account</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Account Number:</span>
+          <span class="value">63190154070</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Branch Code:</span>
+          <span class="value">250655</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">SWIFT Code:</span>
+          <span class="value">FIRNZAJJ</span>
+        </div>
+        <div class="detail-row reference-row">
+          <span class="label">Reference:</span>
+          <span class="value" id="eft-reference">LOADING...</span>
+        </div>
       </div>
-      <div class="modal-body">
-        <div class="success-icon">✓</div>
-        <p class="instruction-text">
-          Thank you for choosing the <strong id="eft-plan-name">Professional</strong> plan. Please use
-          the details below to complete your payment.
-        </p>
-        <p class="email-note">Please follow the steps below to finalize your upgrade.</p>
 
-        <div class="bank-details-card">
-          <div class="detail-row">
-            <span class="label">Bank Name:</span>
-            <span class="value">First Business Zero</span>
-          </div>
-          <div class="detail-row">
-            <span class="label">Account Type:</span>
-            <span class="value">Current Account</span>
-          </div>
-          <div class="detail-row">
-            <span class="label">Account Number:</span>
-            <span class="value">63190154070</span>
-          </div>
-          <div class="detail-row">
-            <span class="label">Branch Code:</span>
-            <span class="value">250655</span>
-          </div>
-          <div class="detail-row">
-            <span class="label">SWIFT Code:</span>
-            <span class="value">FIRNZAJJ</span>
-          </div>
-          <div class="detail-row reference-row">
-            <span class="label">Reference:</span>
-            <span class="value" id="eft-reference">LOADING...</span>
-          </div>
-        </div>
-
-        <div class="next-steps">
-          <h4>Next Steps:</h4>
-          <ol>
-            <li>Make the transfer using the reference above.</li>
-            <li>
-              Submit your proof of payment via our <a
-                href="/contact?inquiry=sales&subject=Proof%20of%20Payment">Contact Form</a
-              >.
-            </li>
-            <li>Your account will be upgraded within 24-48 hours.</li>
-          </ol>
-        </div>
+      <div class="next-steps">
+        <h4>Next Steps:</h4>
+        <ol>
+          <li>Make the transfer using the reference above.</li>
+          <li>
+            Submit your proof of payment via our <a
+              href="/contact?inquiry=sales&subject=Proof%20of%20Payment">Contact Form</a
+            >.
+          </li>
+          <li>Your account will be upgraded within 24-48 hours.</li>
+        </ol>
       </div>
     </div>
-  </dialog>
+  </div>
+</dialog>
 
-  <!-- Bitcoin Payment Modal -->
-  <dialog id="btc-modal" class="modal">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h2>Bitcoin Payment Details</h2>
-        <button class="close-modal-btc">&times;</button>
+<!-- Bitcoin Payment Modal -->
+<dialog id="btc-modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Bitcoin Payment Details</h2>
+      <button class="close-modal-btc">&times;</button>
+    </div>
+    <div class="modal-body btc-body">
+      <div class="success-icon btc-icon">₿</div>
+      <p class="instruction-text">
+        Thank you for choosing the <strong id="btc-plan-name">Professional</strong> plan. Please use the
+        details below to complete your payment.
+      </p>
+
+      <div class="btc-qr-container">
+        <img src="/bitcoin-qr.png" alt="Bitcoin QR Code" class="btc-qr-code" />
       </div>
-      <div class="modal-body btc-body">
-        <div class="success-icon btc-icon">₿</div>
-        <p class="instruction-text">
-          Thank you for choosing the <strong id="btc-plan-name">Professional</strong> plan. Please use
-          the details below to complete your payment.
-        </p>
 
-        <div class="btc-qr-container">
-          <img src="/bitcoin-qr.png" alt="Bitcoin QR Code" class="btc-qr-code" />
+      <div class="bank-details-card btc-card">
+        <div class="detail-row btc-row">
+          <span class="label">Wallet Address:</span>
+          <span class="value wallet-value">17B2BCJfDyNeMoFZ2mbAVHnmL8CwogQFeB</span>
+          <button
+            class="copy-btn"
+            onclick="navigator.clipboard.writeText('17B2BCJfDyNeMoFZ2mbAVHnmL8CwogQFeB').then(() => {this.textContent='Copied!'; setTimeout(()=>this.textContent='Copy', 2000)})"
+            >Copy</button
+          >
         </div>
+        <div class="detail-row reference-row">
+          <span class="label">Reference:</span>
+          <span class="value" id="btc-reference">LOADING...</span>
+        </div>
+      </div>
 
-        <div class="bank-details-card btc-card">
-          <div class="detail-row btc-row">
-            <span class="label">Wallet Address:</span>
-            <span class="value wallet-value">17B2BCJfDyNeMoFZ2mbAVHnmL8CwogQFeB</span>
-            <button
-              class="copy-btn"
-              onclick="navigator.clipboard.writeText('17B2BCJfDyNeMoFZ2mbAVHnmL8CwogQFeB').then(() => {this.textContent='Copied!'; setTimeout(()=>this.textContent='Copy', 2000)})"
-              >Copy</button
-            >
-          </div>
-          <div class="detail-row reference-row">
-            <span class="label">Reference:</span>
-            <span class="value" id="btc-reference">LOADING...</span>
-          </div>
-        </div>
-
-        <div class="next-steps">
-          <h4>Next Steps:</h4>
-          <ol>
-            <li>Send the payment to the address above.</li>
-            <li>
-              Submit your transaction hash via our <a
-                href="/contact?inquiry=sales&subject=BTC%20Transaction%20Proof">Contact Form</a
-              >.
-            </li>
-            <li>Your account will be upgraded within 24 hours of confirmation.</li>
-          </ol>
-        </div>
+      <div class="next-steps">
+        <h4>Next Steps:</h4>
+        <ol>
+          <li>Send the payment to the address above.</li>
+          <li>
+            Submit your transaction hash via our <a
+              href="/contact?inquiry=sales&subject=BTC%20Transaction%20Proof">Contact Form</a
+            >.
+          </li>
+          <li>Your account will be upgraded within 24 hours of confirmation.</li>
+        </ol>
       </div>
     </div>
-  </dialog>
+  </div>
+</dialog>
 
-  <script>
-    import { supabaseBrowser, supabaseAnonKey, supabaseAnonJwt } from '../lib/supabase-browser';
+<script>
+  import { supabaseBrowser, supabaseAnonKey, supabaseAnonJwt } from '../lib/supabase-browser';
 
-    async function handleSubscribe(tier, method = 'paypal') {
-      const button = document.querySelector(`[data-tier="${tier}"][data-method="${method}"]`);
-      const originalText = button.textContent;
-      button.textContent = 'Processing...';
-      button.disabled = true;
+  async function handleSubscribe(tier, method = 'paypal') {
+    const button = document.querySelector(`[data-tier="${tier}"][data-method="${method}"]`);
+    const originalText = button.textContent;
+    button.textContent = 'Processing...';
+    button.disabled = true;
 
-      try {
-        if (method === 'eft') {
-          await handleEFTFlow(tier);
+    try {
+      if (method === 'eft') {
+        await handleEFTFlow(tier);
+        return;
+      }
+
+      if (method === 'paypal') {
+        // PayPal subscription flow
+        const {
+          data: { session: currentSession },
+          error: sessionError,
+        } = await supabaseBrowser.auth.getSession();
+
+        if (sessionError || !currentSession) {
+          // Store pending subscription server-side
+          try {
+            const saveResponse = await fetch('/api/subscription/pending/save', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                Authorization: `Bearer ${supabaseAnonJwt}`,
+              },
+              body: JSON.stringify({
+                tier,
+                checkoutData: { timestamp: Date.now() },
+              }),
+            });
+
+            if (!saveResponse.ok) {
+              throw new Error('Failed to save pending subscription');
+            }
+
+            const saveData = await saveResponse.json();
+            console.log('[PayPal] Pending subscription saved:', saveData.pending_token);
+
+            // Redirect to login with pending token
+            window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing?pending=' + saveData.pending_token)}`;
+          } catch (saveError) {
+            console.error('[PayPal] Failed to save pending subscription:', saveError);
+            alert('Failed to prepare subscription. Please try again.');
+            button.textContent = originalText;
+            button.disabled = false;
+          }
           return;
         }
 
-        if (method === 'paypal') {
-          // PayPal subscription flow
-          const {
-            data: { session: currentSession },
-            error: sessionError,
-          } = await supabaseBrowser.auth.getSession();
+        if (!currentSession.user) {
+          throw new Error('No valid user session available. Please log in again.');
+        }
 
-          if (sessionError || !currentSession) {
-            // Store pending subscription server-side
-            try {
-              const saveResponse = await fetch('/api/subscription/pending/save', {
-                method: 'POST',
-                headers: {
-                  'Content-Type': 'application/json',
-                  Authorization: `Bearer ${supabaseAnonJwt}`,
-                },
-                body: JSON.stringify({
-                  tier,
-                  checkoutData: { timestamp: Date.now() },
-                }),
-              });
+        console.log('[PayPal] Session validated:', {
+          userId: currentSession.user.id,
+          userEmail: currentSession.user.email,
+          expiresAt: currentSession.expires_at,
+          expiresIn: currentSession.expires_at
+            ? Math.floor((currentSession.expires_at * 1000 - Date.now()) / 1000)
+            : 'unknown',
+        });
 
-              if (!saveResponse.ok) {
-                throw new Error('Failed to save pending subscription');
-              }
+        // Call Edge Function directly with fetch to avoid any automatic JWT handling
+        const functionUrl = `${supabaseBrowser.supabaseUrl}/functions/v1/paypal-create-subscription`;
 
-              const saveData = await saveResponse.json();
-              console.log('[PayPal] Pending subscription saved:', saveData.pending_token);
+        console.log('🎯🎯🎯 FRONTEND: About to call Edge Function...');
+        console.log('🎯 Supabase URL:', supabaseBrowser.supabaseUrl);
+        console.log('🎯 Supabase client details:', {
+          url: supabaseBrowser.supabaseUrl,
+          keyLength: supabaseBrowser.supabaseKey.length,
+          keyPrefix: supabaseBrowser.supabaseKey.substring(0, 20),
+        });
+        console.log('🎯 Function URL:', functionUrl);
+        console.log('🎯 Current timestamp:', new Date().toISOString());
+        console.log('🎯 User session details:', {
+          userId: currentSession.user.id,
+          userEmail: currentSession.user.email,
+          sessionExpiry: currentSession.expires_at,
+          tokenExpiry: new Date(currentSession.expires_at * 1000).toISOString(),
+          currentTime: new Date().toISOString(),
+          tokenExpired: currentSession.expires_at * 1000 < Date.now(),
+          tokenValidFor:
+            Math.floor((currentSession.expires_at * 1000 - Date.now()) / 1000 / 60) + ' minutes',
+        });
 
-              // Redirect to login with pending token
-              window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing?pending=' + saveData.pending_token)}`;
-            } catch (saveError) {
-              console.error('[PayPal] Failed to save pending subscription:', saveError);
-              alert('Failed to prepare subscription. Please try again.');
-              button.textContent = originalText;
-              button.disabled = false;
-            }
-            return;
+        // Check if token is expired
+        if (currentSession.expires_at * 1000 < Date.now()) {
+          console.error('🎯 JWT token is expired!');
+          throw new Error('Session expired. Please log in again.');
+        }
+
+        // Force refresh token if it's close to expiry
+        const timeToExpiry = (currentSession.expires_at * 1000 - Date.now()) / 1000 / 60; // minutes
+        if (timeToExpiry < 5) {
+          // Less than 5 minutes
+          console.log('🎯 Token expires soon, refreshing...');
+          const { data: refreshData, error: refreshError } =
+            await supabaseBrowser.auth.refreshSession();
+          if (refreshError) {
+            console.error('🎯 Token refresh failed:', refreshError);
+            throw new Error('Session refresh failed: ' + refreshError.message);
           }
-
-          if (!currentSession.user) {
-            throw new Error('No valid user session available. Please log in again.');
+          if (refreshData.session) {
+            console.log('🎯 Session refreshed successfully');
+            // Use the refreshed session
+            currentSession.access_token = refreshData.session.access_token;
+            currentSession.expires_at = refreshData.session.expires_at;
           }
+        }
 
-          console.log('[PayPal] Session validated:', {
-            userId: currentSession.user.id,
-            userEmail: currentSession.user.email,
-            expiresAt: currentSession.expires_at,
-            expiresIn: currentSession.expires_at
-              ? Math.floor((currentSession.expires_at * 1000 - Date.now()) / 1000)
-              : 'unknown',
+        // Check if token is expired
+        if (currentSession.expires_at * 1000 < Date.now()) {
+          console.error('🎯 JWT token is expired!');
+          throw new Error('Session expired. Please log in again.');
+        }
+        console.log('[PayPal] Request payload:', {
+          tier,
+          userId: currentSession.user.id,
+          userIdType: typeof currentSession.user.id,
+          userIdLength: currentSession.user.id.length,
+          return_url: window.location.origin + '/checkout/success',
+          cancel_url: window.location.origin + '/checkout/cancel',
+        });
+
+        // First test if Edge Function is reachable with GET request
+        console.log('🧪 Testing Edge Function connectivity...');
+        try {
+          const testResponse = await fetch(functionUrl, {
+            method: 'GET',
+            headers: {
+              Authorization: `Bearer ${supabaseAnonJwt}`,
+            },
           });
+          console.log('🧪 Test GET response status:', testResponse.status);
+          const testData = await testResponse.json();
+          console.log('🧪 Test GET response data:', testData);
+        } catch (testError) {
+          console.error('🧪 Test GET failed:', testError);
+        }
 
-          // Call Edge Function directly with fetch to avoid any automatic JWT handling
-          const functionUrl = `${supabaseBrowser.supabaseUrl}/functions/v1/paypal-create-subscription`;
-
-          console.log('🎯🎯🎯 FRONTEND: About to call Edge Function...');
-          console.log('🎯 Supabase URL:', supabaseBrowser.supabaseUrl);
-          console.log('🎯 Supabase client details:', {
-            url: supabaseBrowser.supabaseUrl,
-            keyLength: supabaseBrowser.supabaseKey.length,
-            keyPrefix: supabaseBrowser.supabaseKey.substring(0, 20),
-          });
-          console.log('🎯 Function URL:', functionUrl);
-          console.log('🎯 Current timestamp:', new Date().toISOString());
-          console.log('🎯 User session details:', {
-            userId: currentSession.user.id,
-            userEmail: currentSession.user.email,
-            sessionExpiry: currentSession.expires_at,
-            tokenExpiry: new Date(currentSession.expires_at * 1000).toISOString(),
-            currentTime: new Date().toISOString(),
-            tokenExpired: currentSession.expires_at * 1000 < Date.now(),
-            tokenValidFor:
-              Math.floor((currentSession.expires_at * 1000 - Date.now()) / 1000 / 60) + ' minutes',
-          });
-
-          // Check if token is expired
-          if (currentSession.expires_at * 1000 < Date.now()) {
-            console.error('🎯 JWT token is expired!');
-            throw new Error('Session expired. Please log in again.');
-          }
-
-          // Force refresh token if it's close to expiry
-          const timeToExpiry = (currentSession.expires_at * 1000 - Date.now()) / 1000 / 60; // minutes
-          if (timeToExpiry < 5) {
-            // Less than 5 minutes
-            console.log('🎯 Token expires soon, refreshing...');
-            const { data: refreshData, error: refreshError } =
-              await supabaseBrowser.auth.refreshSession();
-            if (refreshError) {
-              console.error('🎯 Token refresh failed:', refreshError);
-              throw new Error('Session refresh failed: ' + refreshError.message);
-            }
-            if (refreshData.session) {
-              console.log('🎯 Session refreshed successfully');
-              // Use the refreshed session
-              currentSession.access_token = refreshData.session.access_token;
-              currentSession.expires_at = refreshData.session.expires_at;
-            }
-          }
-
-          // Check if token is expired
-          if (currentSession.expires_at * 1000 < Date.now()) {
-            console.error('🎯 JWT token is expired!');
-            throw new Error('Session expired. Please log in again.');
-          }
-          console.log('[PayPal] Request payload:', {
+        console.log('🎯 Making actual POST request...');
+        console.log('🎯 Full request details:', {
+          url: functionUrl,
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${currentSession.access_token.substring(0, 20)}...`,
+          },
+          body: JSON.stringify({
             tier,
             userId: currentSession.user.id,
-            userIdType: typeof currentSession.user.id,
-            userIdLength: currentSession.user.id.length,
             return_url: window.location.origin + '/checkout/success',
             cancel_url: window.location.origin + '/checkout/cancel',
-          });
+          }),
+        });
 
-          // First test if Edge Function is reachable with GET request
-          console.log('🧪 Testing Edge Function connectivity...');
-          try {
-            const testResponse = await fetch(functionUrl, {
-              method: 'GET',
-              headers: {
-                Authorization: `Bearer ${supabaseAnonJwt}`,
-              },
-            });
-            console.log('🧪 Test GET response status:', testResponse.status);
-            const testData = await testResponse.json();
-            console.log('🧪 Test GET response data:', testData);
-          } catch (testError) {
-            console.error('🧪 Test GET failed:', testError);
-          }
-
-          console.log('🎯 Making actual POST request...');
-          console.log('🎯 Full request details:', {
-            url: functionUrl,
+        let response;
+        try {
+          response = await fetch(functionUrl, {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
-              Authorization: `Bearer ${currentSession.access_token.substring(0, 20)}...`,
+              Authorization: `Bearer ${supabaseAnonJwt}`,
             },
             body: JSON.stringify({
               tier,
@@ -1238,453 +1255,436 @@ import Footer from '../components/Footer.astro';
               cancel_url: window.location.origin + '/checkout/cancel',
             }),
           });
-
-          let response;
-          try {
-            response = await fetch(functionUrl, {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                Authorization: `Bearer ${supabaseAnonJwt}`,
-              },
-              body: JSON.stringify({
-                tier,
-                userId: currentSession.user.id,
-                return_url: window.location.origin + '/checkout/success',
-                cancel_url: window.location.origin + '/checkout/cancel',
-              }),
-            });
-            console.log('🎯 Fetch promise resolved');
-          } catch (fetchError) {
-            console.error('🎯 Fetch threw an error:', fetchError);
-            throw new Error(`Network error: ${fetchError.message}`);
-          }
-
-          console.log('🎯 Fetch completed, response received');
-          console.log('🎯 Raw response status:', response.status);
-          console.log('🎯 Raw response status text:', response.statusText);
-          console.log('🎯 Raw response headers:', Object.fromEntries(response.headers.entries()));
-          console.log('🎯 Response ok:', response.ok);
-
-          if (!response.ok) {
-            console.error('[PayPal] Response not OK');
-            let errorText;
-            try {
-              errorText = await response.text();
-              console.error('[PayPal] Error response text:', errorText);
-            } catch (textError) {
-              console.error('[PayPal] Failed to read error response:', textError);
-              errorText = 'Unable to read error response';
-            }
-
-            // Try to parse as JSON
-            let errorData;
-            try {
-              if (errorText) {
-                errorData = JSON.parse(errorText);
-                console.error('[PayPal] Parsed error data:', errorData);
-              }
-            } catch (parseError) {
-              console.error('[PayPal] Error response not valid JSON:', parseError);
-            }
-
-            const errorMessage =
-              errorData?.error || errorData?.message || errorText || `HTTP ${response.status}`;
-            console.error('[PayPal] Final error message:', errorMessage);
-            throw new Error(errorMessage);
-          }
-
-          let responseData;
-          try {
-            responseData = await response.json();
-            console.log('[PayPal] Successfully parsed response JSON:', responseData);
-          } catch (jsonError) {
-            console.error('[PayPal] Failed to parse success response as JSON:', jsonError);
-            const textResponse = await response.text();
-            console.error('[PayPal] Raw success response:', textResponse);
-            throw new Error('Invalid response format from server');
-          }
-
-          // Check for version in response to verify we're hitting the new code
-          if (responseData?.version) {
-            console.log('[PayPal] Response version:', responseData.version);
-          }
-
-          // Redirect to PayPal
-          if (responseData?.approval_url) {
-            console.log('[PayPal] Redirecting to PayPal:', responseData.approval_url);
-            window.location.href = responseData.approval_url;
-          } else {
-            throw new Error('No approval URL returned');
-          }
-        } else if (method === 'eft') {
-          // EFT/Bank Transfer
-          const amount = tier === 'professional' ? 295 : 795;
-          const subject = `TSTR ${tier.charAt(0).toUpperCase() + tier.slice(1)} Plan - Bank Transfer`;
-
-          window.location.href = `/contact?inquiry=sales&subject=${encodeURIComponent(subject)}`;
-          button.textContent = originalText;
-          button.disabled = false;
-          return;
-        } else if (method === 'btc') {
-          // Bitcoin payment
-          const amount = tier === 'professional' ? 295 : 795;
-          const subject = `TSTR ${tier.charAt(0).toUpperCase() + tier.slice(1)} Plan - Bitcoin Payment`;
-
-          window.location.href = `/contact?inquiry=sales&subject=${encodeURIComponent(subject)}`;
-          button.textContent = originalText;
-          button.disabled = false;
-          return;
-        }
-      } catch (error) {
-        console.error('Subscription error:', error);
-
-        let errorDetail = error?.message || 'Unknown error';
-
-        // Try to extract detailed error from Supabase FunctionsHttpError
-        if (error.context && typeof error.context.json === 'function') {
-          try {
-            const body = await error.context.json();
-            errorDetail = body.error || body.message || JSON.stringify(body);
-            if (body.details) {
-              console.error('Detailed PayPal error:', body.details);
-              errorDetail += ': ' + (body.details.message || JSON.stringify(body.details));
-            }
-          } catch (e) {
-            console.error('Failed to parse error body:', e);
-          }
-        } else if (error.error_description) {
-          errorDetail = error.error_description;
-        } else if (typeof error === 'object' && error !== null && !(error instanceof Error)) {
-          errorDetail = JSON.stringify(error);
+          console.log('🎯 Fetch promise resolved');
+        } catch (fetchError) {
+          console.error('🎯 Fetch threw an error:', fetchError);
+          throw new Error(`Network error: ${fetchError.message}`);
         }
 
-        alert(`Failed to start checkout: ${errorDetail}. Please try again or contact support.`);
-        button.textContent = originalText;
-        button.disabled = false;
-      }
-    }
-
-    // EFT Payment Flow Handler
-    async function handleEFTFlow(tier) {
-      const button = document.querySelector(`[data-tier="${tier}"][data-method="eft"]`);
-      const originalText = button.textContent;
-      button.textContent = 'Loading...';
-      button.disabled = true;
-
-      try {
-        const {
-          data: { session },
-          error,
-        } = await supabaseBrowser.auth.getSession();
-
-        if (error || !session) {
-          // Redirect to login if not authenticated
-          window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing')}`;
-          return;
-        }
-
-        // Tier details
-        const amounts = {
-          professional: '$295.00',
-          premium: '$795.00',
-        };
-        const planName = tier.charAt(0).toUpperCase() + tier.slice(1);
-        const amount = amounts[tier];
-
-        // Call API to generate reference and send email
-        const response = await fetch('/api/subscription/eft', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Authorization: `Bearer ${session.access_token}`,
-          },
-          body: JSON.stringify({
-            plan: planName,
-            amount: amount,
-          }),
-        });
+        console.log('🎯 Fetch completed, response received');
+        console.log('🎯 Raw response status:', response.status);
+        console.log('🎯 Raw response status text:', response.statusText);
+        console.log('🎯 Raw response headers:', Object.fromEntries(response.headers.entries()));
+        console.log('🎯 Response ok:', response.ok);
 
         if (!response.ok) {
-          let errorMsg = 'Failed to initiate EFT payment';
+          console.error('[PayPal] Response not OK');
+          let errorText;
           try {
-            const errorData = await response.json();
-            if (errorData.error) errorMsg = errorData.error;
-          } catch (e) {
-            // Use default message if JSON parsing fails
+            errorText = await response.text();
+            console.error('[PayPal] Error response text:', errorText);
+          } catch (textError) {
+            console.error('[PayPal] Failed to read error response:', textError);
+            errorText = 'Unable to read error response';
           }
-          throw new Error(errorMsg);
+
+          // Try to parse as JSON
+          let errorData;
+          try {
+            if (errorText) {
+              errorData = JSON.parse(errorText);
+              console.error('[PayPal] Parsed error data:', errorData);
+            }
+          } catch (parseError) {
+            console.error('[PayPal] Error response not valid JSON:', parseError);
+          }
+
+          const errorMessage =
+            errorData?.error || errorData?.message || errorText || `HTTP ${response.status}`;
+          console.error('[PayPal] Final error message:', errorMessage);
+          throw new Error(errorMessage);
         }
 
-        const data = await response.json();
-
-        // Show Modal
-        const modal = document.getElementById('eft-modal');
-        const planNameEl = document.getElementById('eft-plan-name');
-        const refEl = document.getElementById('eft-reference');
-
-        if (planNameEl) planNameEl.textContent = planName;
-        if (refEl) refEl.textContent = data.reference;
-
-        if (modal) {
-          modal.showModal();
-          // Reset button state immediately since modal is open
-          button.textContent = originalText;
-          button.disabled = false;
+        let responseData;
+        try {
+          responseData = await response.json();
+          console.log('[PayPal] Successfully parsed response JSON:', responseData);
+        } catch (jsonError) {
+          console.error('[PayPal] Failed to parse success response as JSON:', jsonError);
+          const textResponse = await response.text();
+          console.error('[PayPal] Raw success response:', textResponse);
+          throw new Error('Invalid response format from server');
         }
-      } catch (err) {
-        console.error('EFT Flow Error:', err);
-        alert(
-          `Failed to load bank details: ${err.message || 'Unknown error'}. Please try again or contact support.`
-        );
+
+        // Check for version in response to verify we're hitting the new code
+        if (responseData?.version) {
+          console.log('[PayPal] Response version:', responseData.version);
+        }
+
+        // Redirect to PayPal
+        if (responseData?.approval_url) {
+          console.log('[PayPal] Redirecting to PayPal:', responseData.approval_url);
+          window.location.href = responseData.approval_url;
+        } else {
+          throw new Error('No approval URL returned');
+        }
+      } else if (method === 'eft') {
+        // EFT/Bank Transfer
+        const amount = tier === 'professional' ? 295 : 795;
+        const subject = `TSTR ${tier.charAt(0).toUpperCase() + tier.slice(1)} Plan - Bank Transfer`;
+
+        window.location.href = `/contact?inquiry=sales&subject=${encodeURIComponent(subject)}`;
         button.textContent = originalText;
         button.disabled = false;
-      }
-    }
+        return;
+      } else if (method === 'btc') {
+        // Bitcoin payment
+        const amount = tier === 'professional' ? 295 : 795;
+        const subject = `TSTR ${tier.charAt(0).toUpperCase() + tier.slice(1)} Plan - Bitcoin Payment`;
 
-    // Bitcoin Payment Flow Handler
-    async function handleBTCFlow(tier) {
-      const button = document.querySelector(`[data-tier="${tier}"][data-method="btc"]`);
-      const originalText = button.textContent;
-      button.textContent = 'Loading...';
-      button.disabled = true;
-
-      try {
-        const {
-          data: { session },
-          error,
-        } = await supabaseBrowser.auth.getSession();
-
-        if (error || !session) {
-          window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing')}`;
-          return;
-        }
-
-        const amounts = {
-          professional: '$295.00',
-          premium: '$795.00',
-        };
-        const planName = tier.charAt(0).toUpperCase() + tier.slice(1);
-        const amount = amounts[tier];
-
-        const response = await fetch('/api/subscription/eft', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Authorization: `Bearer ${session.access_token}`,
-          },
-          body: JSON.stringify({
-            plan: planName,
-            amount: amount,
-          }),
-        });
-
-        if (!response.ok) {
-          let errorMsg = 'Failed to initiate Bitcoin payment';
-          try {
-            const errorData = await response.json();
-            if (errorData.error) errorMsg = errorData.error;
-          } catch (e) {
-            console.error('Session check error:', e);
-          }
-          throw new Error(errorMsg);
-        }
-
-        const data = await response.json();
-
-        const modal = document.getElementById('btc-modal');
-        const planNameEl = document.getElementById('btc-plan-name');
-        const refEl = document.getElementById('btc-reference');
-
-        if (planNameEl) planNameEl.textContent = planName;
-        if (refEl) refEl.textContent = data.reference;
-
-        if (modal) {
-          modal.showModal();
-          button.textContent = originalText;
-          button.disabled = false;
-        }
-      } catch (err) {
-        console.error('BTC Flow Error:', err);
-        alert(
-          `Failed to load Bitcoin details: ${err.message || 'Unknown error'}. Please try again or contact support.`
-        );
+        window.location.href = `/contact?inquiry=sales&subject=${encodeURIComponent(subject)}`;
         button.textContent = originalText;
         button.disabled = false;
+        return;
       }
-    }
-
-    // Modal Close Logic
-    const modal = document.getElementById('eft-modal');
-    const closeBtn = document.querySelector('.close-modal');
-
-    if (modal && closeBtn) {
-      closeBtn.addEventListener('click', () => {
-        modal.close();
-      });
-
-      modal.addEventListener('click', (e) => {
-        const dialogDimensions = modal.getBoundingClientRect();
-        if (
-          e.clientX < dialogDimensions.left ||
-          e.clientX > dialogDimensions.right ||
-          e.clientY < dialogDimensions.top ||
-          e.clientY > dialogDimensions.bottom
-        ) {
-          modal.close();
-        }
-      });
-    }
-
-    // Bitcoin Modal Close Logic
-    const btcModal = document.getElementById('btc-modal');
-    const btcCloseBtn = document.querySelector('.close-modal-btc');
-
-    if (btcModal && btcCloseBtn) {
-      btcCloseBtn.addEventListener('click', () => {
-        btcModal.close();
-      });
-
-      btcModal.addEventListener('click', (e) => {
-        const dialogDimensions = btcModal.getBoundingClientRect();
-        if (
-          e.clientX < dialogDimensions.left ||
-          e.clientX > dialogDimensions.right ||
-          e.clientY < dialogDimensions.top ||
-          e.clientY > dialogDimensions.bottom
-        ) {
-          btcModal.close();
-        }
-      });
-    }
-
-    // Safely attach click handlers with error handling
-    try {
-      // PayPal buttons
-      document
-        .getElementById('btn-professional-paypal')
-        ?.addEventListener('click', () => handleSubscribe('professional', 'paypal'));
-      document
-        .getElementById('btn-premium-paypal')
-        ?.addEventListener('click', () => handleSubscribe('premium', 'paypal'));
-
-      // EFT buttons
-      document
-        .getElementById('btn-professional-eft')
-        ?.addEventListener('click', () => handleEFTFlow('professional'));
-      document
-        .getElementById('btn-premium-eft')
-        ?.addEventListener('click', () => handleEFTFlow('premium'));
-
-      // Bitcoin buttons
-      document
-        .getElementById('btn-professional-btc')
-        ?.addEventListener('click', () => handleBTCFlow('professional'));
-      document
-        .getElementById('btn-premium-btc')
-        ?.addEventListener('click', () => handleBTCFlow('premium'));
     } catch (error) {
-      console.warn('Failed to initialize subscription handlers:', error);
-      // If initialization fails, disable the buttons gracefully
-      document.addEventListener('DOMContentLoaded', () => {
-        const paypalBtns = document.querySelectorAll('[data-method="paypal"]');
+      console.error('Subscription error:', error);
 
-        paypalBtns.forEach((btn) => {
-          btn.disabled = true;
-          btn.title = 'Subscription system temporarily unavailable';
-          btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            alert('Subscription system is temporarily unavailable. Please try again later.');
-          });
+      let errorDetail = error?.message || 'Unknown error';
+
+      // Try to extract detailed error from Supabase FunctionsHttpError
+      if (error.context && typeof error.context.json === 'function') {
+        try {
+          const body = await error.context.json();
+          errorDetail = body.error || body.message || JSON.stringify(body);
+          if (body.details) {
+            console.error('Detailed PayPal error:', body.details);
+            errorDetail += ': ' + (body.details.message || JSON.stringify(body.details));
+          }
+        } catch (e) {
+          console.error('Failed to parse error body:', e);
+        }
+      } else if (error.error_description) {
+        errorDetail = error.error_description;
+      } else if (typeof error === 'object' && error !== null && !(error instanceof Error)) {
+        errorDetail = JSON.stringify(error);
+      }
+
+      alert(`Failed to start checkout: ${errorDetail}. Please try again or contact support.`);
+      button.textContent = originalText;
+      button.disabled = false;
+    }
+  }
+
+  // EFT Payment Flow Handler
+  async function handleEFTFlow(tier) {
+    const button = document.querySelector(`[data-tier="${tier}"][data-method="eft"]`);
+    const originalText = button.textContent;
+    button.textContent = 'Loading...';
+    button.disabled = true;
+
+    try {
+      const {
+        data: { session },
+        error,
+      } = await supabaseBrowser.auth.getSession();
+
+      if (error || !session) {
+        // Redirect to login if not authenticated
+        window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing')}`;
+        return;
+      }
+
+      // Tier details
+      const amounts = {
+        professional: '$295.00',
+        premium: '$795.00',
+      };
+      const planName = tier.charAt(0).toUpperCase() + tier.slice(1);
+      const amount = amounts[tier];
+
+      // Call API to generate reference and send email
+      const response = await fetch('/api/subscription/eft', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${session.access_token}`,
+        },
+        body: JSON.stringify({
+          plan: planName,
+          amount: amount,
+        }),
+      });
+
+      if (!response.ok) {
+        let errorMsg = 'Failed to initiate EFT payment';
+        try {
+          const errorData = await response.json();
+          if (errorData.error) errorMsg = errorData.error;
+        } catch (e) {
+          // Use default message if JSON parsing fails
+        }
+        throw new Error(errorMsg);
+      }
+
+      const data = await response.json();
+
+      // Show Modal
+      const modal = document.getElementById('eft-modal');
+      const planNameEl = document.getElementById('eft-plan-name');
+      const refEl = document.getElementById('eft-reference');
+
+      if (planNameEl) planNameEl.textContent = planName;
+      if (refEl) refEl.textContent = data.reference;
+
+      if (modal) {
+        modal.showModal();
+        // Reset button state immediately since modal is open
+        button.textContent = originalText;
+        button.disabled = false;
+      }
+    } catch (err) {
+      console.error('EFT Flow Error:', err);
+      alert(
+        `Failed to load bank details: ${err.message || 'Unknown error'}. Please try again or contact support.`
+      );
+      button.textContent = originalText;
+      button.disabled = false;
+    }
+  }
+
+  // Bitcoin Payment Flow Handler
+  async function handleBTCFlow(tier) {
+    const button = document.querySelector(`[data-tier="${tier}"][data-method="btc"]`);
+    const originalText = button.textContent;
+    button.textContent = 'Loading...';
+    button.disabled = true;
+
+    try {
+      const {
+        data: { session },
+        error,
+      } = await supabaseBrowser.auth.getSession();
+
+      if (error || !session) {
+        window.location.href = `/login?redirect_to=${encodeURIComponent('/pricing')}`;
+        return;
+      }
+
+      const amounts = {
+        professional: '$295.00',
+        premium: '$795.00',
+      };
+      const planName = tier.charAt(0).toUpperCase() + tier.slice(1);
+      const amount = amounts[tier];
+
+      const response = await fetch('/api/subscription/eft', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${session.access_token}`,
+        },
+        body: JSON.stringify({
+          plan: planName,
+          amount: amount,
+        }),
+      });
+
+      if (!response.ok) {
+        let errorMsg = 'Failed to initiate Bitcoin payment';
+        try {
+          const errorData = await response.json();
+          if (errorData.error) errorMsg = errorData.error;
+        } catch (e) {
+          console.error('Session check error:', e);
+        }
+        throw new Error(errorMsg);
+      }
+
+      const data = await response.json();
+
+      const modal = document.getElementById('btc-modal');
+      const planNameEl = document.getElementById('btc-plan-name');
+      const refEl = document.getElementById('btc-reference');
+
+      if (planNameEl) planNameEl.textContent = planName;
+      if (refEl) refEl.textContent = data.reference;
+
+      if (modal) {
+        modal.showModal();
+        button.textContent = originalText;
+        button.disabled = false;
+      }
+    } catch (err) {
+      console.error('BTC Flow Error:', err);
+      alert(
+        `Failed to load Bitcoin details: ${err.message || 'Unknown error'}. Please try again or contact support.`
+      );
+      button.textContent = originalText;
+      button.disabled = false;
+    }
+  }
+
+  // Modal Close Logic
+  const modal = document.getElementById('eft-modal');
+  const closeBtn = document.querySelector('.close-modal');
+
+  if (modal && closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      modal.close();
+    });
+
+    modal.addEventListener('click', (e) => {
+      const dialogDimensions = modal.getBoundingClientRect();
+      if (
+        e.clientX < dialogDimensions.left ||
+        e.clientX > dialogDimensions.right ||
+        e.clientY < dialogDimensions.top ||
+        e.clientY > dialogDimensions.bottom
+      ) {
+        modal.close();
+      }
+    });
+  }
+
+  // Bitcoin Modal Close Logic
+  const btcModal = document.getElementById('btc-modal');
+  const btcCloseBtn = document.querySelector('.close-modal-btc');
+
+  if (btcModal && btcCloseBtn) {
+    btcCloseBtn.addEventListener('click', () => {
+      btcModal.close();
+    });
+
+    btcModal.addEventListener('click', (e) => {
+      const dialogDimensions = btcModal.getBoundingClientRect();
+      if (
+        e.clientX < dialogDimensions.left ||
+        e.clientX > dialogDimensions.right ||
+        e.clientY < dialogDimensions.top ||
+        e.clientY > dialogDimensions.bottom
+      ) {
+        btcModal.close();
+      }
+    });
+  }
+
+  // Safely attach click handlers with error handling
+  try {
+    // PayPal buttons
+    document
+      .getElementById('btn-professional-paypal')
+      ?.addEventListener('click', () => handleSubscribe('professional', 'paypal'));
+    document
+      .getElementById('btn-premium-paypal')
+      ?.addEventListener('click', () => handleSubscribe('premium', 'paypal'));
+
+    // EFT buttons
+    document
+      .getElementById('btn-professional-eft')
+      ?.addEventListener('click', () => handleEFTFlow('professional'));
+    document
+      .getElementById('btn-premium-eft')
+      ?.addEventListener('click', () => handleEFTFlow('premium'));
+
+    // Bitcoin buttons
+    document
+      .getElementById('btn-professional-btc')
+      ?.addEventListener('click', () => handleBTCFlow('professional'));
+    document
+      .getElementById('btn-premium-btc')
+      ?.addEventListener('click', () => handleBTCFlow('premium'));
+  } catch (error) {
+    console.warn('Failed to initialize subscription handlers:', error);
+    // If initialization fails, disable the buttons gracefully
+    document.addEventListener('DOMContentLoaded', () => {
+      const paypalBtns = document.querySelectorAll('[data-method="paypal"]');
+
+      paypalBtns.forEach((btn) => {
+        btn.disabled = true;
+        btn.title = 'Subscription system temporarily unavailable';
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          alert('Subscription system is temporarily unavailable. Please try again later.');
         });
       });
-    }
+    });
+  }
 
-    // Auto-resume pending subscription if returning from login with pending token
-    (function () {
-      const urlParams = new URLSearchParams(window.location.search);
-      const pendingToken = urlParams.get('pending');
+  // Auto-resume pending subscription if returning from login with pending token
+  (function () {
+    const urlParams = new URLSearchParams(window.location.search);
+    const pendingToken = urlParams.get('pending');
 
-      if (pendingToken) {
-        console.log('[Pricing] Pending token detected, attempting to resume subscription');
+    if (pendingToken) {
+      console.log('[Pricing] Pending token detected, attempting to resume subscription');
 
-        // Clean up URL param
-        const url = new URL(window.location.href);
-        url.searchParams.delete('pending');
-        history.replaceState(null, '', url.toString());
+      // Clean up URL param
+      const url = new URL(window.location.href);
+      url.searchParams.delete('pending');
+      history.replaceState(null, '', url.toString());
 
-        // Function to resume and trigger subscription
-        const resumeSubscription = async () => {
-          try {
-            // Resume pending subscription from server
-            const resumeResponse = await fetch('/api/subscription/pending/resume', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                Authorization: `Bearer ${supabaseAnonJwt}`,
-              },
-              body: JSON.stringify({ pendingToken }),
-            });
+      // Function to resume and trigger subscription
+      const resumeSubscription = async () => {
+        try {
+          // Resume pending subscription from server
+          const resumeResponse = await fetch('/api/subscription/pending/resume', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${supabaseAnonJwt}`,
+            },
+            body: JSON.stringify({ pendingToken }),
+          });
 
-            if (!resumeResponse.ok) {
-              const errorData = await resumeResponse.json();
-              throw new Error(errorData.error || 'Failed to resume subscription');
-            }
+          if (!resumeResponse.ok) {
+            const errorData = await resumeResponse.json();
+            throw new Error(errorData.error || 'Failed to resume subscription');
+          }
 
-            const resumeData = await resumeResponse.json();
-            console.log('[Pricing] Subscription resumed:', resumeData.pending_data.tier);
+          const resumeData = await resumeResponse.json();
+          console.log('[Pricing] Subscription resumed:', resumeData.pending_data.tier);
 
-            // Now trigger the PayPal subscription with the resumed tier
-            await handleSubscribe(resumeData.pending_data.tier);
+          // Now trigger the PayPal subscription with the resumed tier
+          await handleSubscribe(resumeData.pending_data.tier);
+          return true;
+        } catch (error) {
+          console.error('[Pricing] Failed to resume subscription:', error);
+          alert(`Failed to resume subscription: ${error.message}`);
+          return false;
+        }
+      };
+
+      // Try immediately, then retry with delays
+      const attemptResume = async () => {
+        try {
+          const {
+            data: { session },
+            error,
+          } = await supabaseBrowser.auth.getSession();
+          if (session && !error) {
+            console.log('[Pricing] Session available, resuming subscription');
+            await resumeSubscription();
             return true;
-          } catch (error) {
-            console.error('[Pricing] Failed to resume subscription:', error);
-            alert(`Failed to resume subscription: ${error.message}`);
-            return false;
+          }
+          return false;
+        } catch (e) {
+          console.error('[Pricing] Error checking session for resume:', e);
+          return false;
+        }
+      };
+
+      // Polling approach for session establishment
+      const pollForSession = async () => {
+        let attempts = 0;
+        const maxAttempts = 20; // 10 seconds at 500ms intervals
+
+        const checkSession = async () => {
+          attempts++;
+          if (await attemptResume()) {
+            return; // Success
+          } else if (attempts >= maxAttempts) {
+            console.error('[Pricing] Failed to establish session for resume after 10 seconds');
+            alert('Session not established. Please refresh the page and try again.');
+          } else {
+            setTimeout(checkSession, 500);
           }
         };
 
-        // Try immediately, then retry with delays
-        const attemptResume = async () => {
-          try {
-            const {
-              data: { session },
-              error,
-            } = await supabaseBrowser.auth.getSession();
-            if (session && !error) {
-              console.log('[Pricing] Session available, resuming subscription');
-              await resumeSubscription();
-              return true;
-            }
-            return false;
-          } catch (e) {
-            console.error('[Pricing] Error checking session for resume:', e);
-            return false;
-          }
-        };
+        checkSession();
+      };
 
-        // Polling approach for session establishment
-        const pollForSession = async () => {
-          let attempts = 0;
-          const maxAttempts = 20; // 10 seconds at 500ms intervals
-
-          const checkSession = async () => {
-            attempts++;
-            if (await attemptResume()) {
-              return; // Success
-            } else if (attempts >= maxAttempts) {
-              console.error('[Pricing] Failed to establish session for resume after 10 seconds');
-              alert('Session not established. Please refresh the page and try again.');
-            } else {
-              setTimeout(checkSession, 500);
-            }
-          };
-
-          checkSession();
-        };
-
-        pollForSession();
-      }
-    })();
-  </script>
-</html>
+      pollForSession();
+    }
+  })();
+</script>

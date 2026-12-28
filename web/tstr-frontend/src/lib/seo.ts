@@ -1,9 +1,9 @@
 /**
- * SEO Helper for TSTR.directory
+ * SEO Helper for TSTR Hub
  * Centralizes title and meta description logic to ensure length compliance.
  */
 
-const BRAND_NAME = 'TSTR.directory';
+const BRAND_NAME = 'TSTR Hub';
 const SHORT_BRAND = 'TSTR';
 
 /**

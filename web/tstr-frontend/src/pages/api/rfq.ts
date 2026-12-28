@@ -3,6 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import { sendEmail, type EmailTemplate } from '../../lib/email';
 import { requiredString, optionalString } from '../../lib/validate';
 import { getServiceKey } from '../../lib/supabase-admin';
+import { BASE_URL } from '../../lib/config';
 
 /**
  * Gated RFQ intake.
@@ -13,7 +14,7 @@ import { getServiceKey } from '../../lib/supabase-admin';
  * disappears. Captured demand is the sales proof.
  */
 
-const INTERNAL_RFQ_INBOX = 'sales@tstr.directory';
+const INTERNAL_RFQ_INBOX = 'sales@mail.tstrhub.com';
 
 function escapeHtml(s: string): string {
   return s
@@ -81,7 +82,7 @@ function createRfqAlertEmail(d: {
           ? `<h3 style="margin-bottom:4px;">Requested lab</h3>
              <p>${escapeHtml(d.labName)}${
                d.listingSlug
-                 ? ` — <a href="https://tstr.directory/listing/${encodeURIComponent(
+                 ? ` — <a href="${BASE_URL}/listing/${encodeURIComponent(
                      d.listingSlug
                    )}">view listing</a>`
                  : ''
