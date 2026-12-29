@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { trackRfqFormOpened, trackRfqFormSubmitted, trackRfqFormSuccess, trackRfqFormError } from '../../lib/posthog-tracking';
 
 interface ContactLabModalProps {
   listingId?: string;

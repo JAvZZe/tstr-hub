@@ -9,6 +9,7 @@ import AdUnit from '../../components/AdUnit.astro';
 import ListingMap from '../../components/ListingMap.astro';
 import AccreditationBadges from '../../components/AccreditationBadges.astro';
 import CapabilityDetail from '../../components/CapabilityDetail.astro';
+import { trackListingView } from '../../lib/posthog-tracking';
 
 // Disable static prerendering for performance - use SSR instead
 export const prerender = false;
@@ -822,5 +823,30 @@ const pageDescription = formatDescription(
 
     // Initialize
     document.addEventListener('DOMContentLoaded', checkAuthAndClaimStatus);
+  </script>
+
+  <!-- Listing view instrumentation (PostHog) — fires once PostHog is ready -->
+  <script is:inline>
+    (function() {
+      var attempts = 0;
+      function fire() {
+        var ph = window.posthog;
+        if (ph && typeof ph.capture === 'function') {
+          ph.capture('listing_view', {
+            listing_id: '{listing.id}',
+            listing_name: {JSON.stringify(listing.business_name)},
+            listing_slug: '{listing.slug}',
+            industry: '{listing.category?.slug ?? ''}',
+            region: '{listing.location?.name ?? ''}',
+            standard: {JSON.stringify(standards.map(function(s){return s.code;}))},
+            verified: {listing.verified ?? false},
+            claimed: {listing.claimed ?? false},
+          });
+        } else if (attempts++ < 10) {
+          setTimeout(fire, 300);
+        }
+      }
+      fire();
+    })();
   </script>
 </BaseLayout>

@@ -396,6 +396,27 @@ const schema = {
     />
   </div>
 
+  <!-- Search results view instrumentation (PostHog) -->
+  <script is:inline>
+    (function() {
+      var attempts = 0;
+      function fire() {
+        var ph = window.posthog;
+        if (ph && typeof ph.capture === 'function') {
+          ph.capture('listing_search_view', {
+            industry: '{industry}',
+            standard: '{standardSlug}',
+            region: '{regionSlug}',
+            listing_count: {pageData?.length ?? 0},
+          });
+        } else if (attempts++ < 10) {
+          setTimeout(fire, 300);
+        }
+      }
+      fire();
+    })();
+  </script>
+
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 </BaseLayout>
 
