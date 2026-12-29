@@ -825,22 +825,40 @@ const pageDescription = formatDescription(
     document.addEventListener('DOMContentLoaded', checkAuthAndClaimStatus);
   </script>
 
-  <!-- Listing view instrumentation (PostHog) — fires once PostHog is ready -->
+  <!-- Listing view instrumentation (PostHog) — server values exposed via a hidden data node,
+       read from dataset in plain client JS (no Astro interpolation inside <script is:inline>). -->
+  <div
+    id="tstr-listing-view-config"
+    data-listing-id="{listing.id}"
+    data-listing-name="{listing.business_name}"
+    data-listing-slug="{listing.slug}"
+    data-industry="{listing.category?.slug ?? ''}"
+    data-region="{listing.location?.name ?? ''}"
+    data-standard="{standards.map(function(s){return s.code;}).join(',')}"
+    data-verified="{listing.verified ? 'true' : 'false'}"
+    data-claimed="{listing.claimed ? 'true' : 'false'}"
+    hidden
+    aria-hidden="true"
+  >
+  </div>
   <script is:inline>
-    (function() {
+    (function () {
       var attempts = 0;
       function fire() {
         var ph = window.posthog;
         if (ph && typeof ph.capture === 'function') {
+          var cfg = document.getElementById('tstr-listing-view-config');
+          var ds = cfg && cfg.dataset ? cfg.dataset : {};
+          var rawStandard = ds.standard || '';
           ph.capture('listing_view', {
-            listing_id: '{listing.id}',
-            listing_name: {JSON.stringify(listing.business_name)},
-            listing_slug: '{listing.slug}',
-            industry: '{listing.category?.slug ?? ''}',
-            region: '{listing.location?.name ?? ''}',
-            standard: {JSON.stringify(standards.map(function(s){return s.code;}))},
-            verified: {listing.verified ?? false},
-            claimed: {listing.claimed ?? false},
+            listing_id: ds.listingId || '',
+            listing_name: ds.listingName || '',
+            listing_slug: ds.listingSlug || '',
+            industry: ds.industry || '',
+            region: ds.region || '',
+            standard: rawStandard ? rawStandard.split(',') : null,
+            verified: ds.verified === 'true',
+            claimed: ds.claimed === 'true',
           });
         } else if (attempts++ < 10) {
           setTimeout(fire, 300);

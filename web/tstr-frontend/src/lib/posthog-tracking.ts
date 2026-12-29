@@ -16,7 +16,11 @@
 /** Safely capture a PostHog event. No-op if posthog isn't available. */
 export function track(eventName: string, properties?: Record<string, unknown>): void {
   try {
-    const ph = (window as unknown as { posthog?: { capture: (name: string, props?: Record<string, unknown>) => void } }).posthog;
+    const ph = (
+      window as unknown as {
+        posthog?: { capture: (name: string, props?: Record<string, unknown>) => void };
+      }
+    ).posthog;
     if (ph && typeof ph.capture === 'function') {
       ph.capture(eventName, properties ?? {});
     }
@@ -79,10 +83,7 @@ export function trackRfqFormSubmitted(props?: {
 }
 
 /** RFQ submission was accepted by the API. */
-export function trackRfqFormSuccess(props?: {
-  listingId?: string;
-  listingName?: string;
-}): void {
+export function trackRfqFormSuccess(props?: { listingId?: string; listingName?: string }): void {
   track('rfq_form_success', {
     listing_id: props?.listingId ?? null,
     listing_name: props?.listingName ?? null,
@@ -90,10 +91,7 @@ export function trackRfqFormSuccess(props?: {
 }
 
 /** RFQ submission failed. */
-export function trackRfqFormError(props?: {
-  error?: string;
-  listingId?: string;
-}): void {
+export function trackRfqFormError(props?: { error?: string; listingId?: string }): void {
   track('rfq_form_error', {
     error: props?.error ?? null,
     listing_id: props?.listingId ?? null,

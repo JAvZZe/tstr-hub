@@ -396,18 +396,27 @@ const schema = {
     />
   </div>
 
-  <!-- Search results view instrumentation (PostHog) -->
+  <!-- Search results view instrumentation (PostHog) — server values exposed via a hidden data node,
+       read from dataset in plain client JS (no Astro interpolation inside <script is:inline>). -->
+  <div id="tstr-search-view-config"
+    data-industry="{industry}"
+    data-standard="{standardSlug}"
+    data-region="{regionSlug}"
+    data-listing-count="{pageData?.length ?? 0}"
+    hidden aria-hidden="true"></div>
   <script is:inline>
     (function() {
       var attempts = 0;
       function fire() {
         var ph = window.posthog;
         if (ph && typeof ph.capture === 'function') {
+          var cfg = document.getElementById('tstr-search-view-config');
+          var ds = cfg && cfg.dataset ? cfg.dataset : {};
           ph.capture('listing_search_view', {
-            industry: '{industry}',
-            standard: '{standardSlug}',
-            region: '{regionSlug}',
-            listing_count: {pageData?.length ?? 0},
+            industry: ds.industry || '',
+            standard: ds.standard || '',
+            region: ds.region || '',
+            listing_count: Number(ds.listingCount || 0),
           });
         } else if (attempts++ < 10) {
           setTimeout(fire, 300);
