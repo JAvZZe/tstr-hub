@@ -54,6 +54,18 @@ export default function ContactLabModal({
     }
   }, [preferredIndustry]);
 
+  // Fire RFQ-opened event when the modal opens (incl. via #rfq hash)
+  useEffect(() => {
+    if (isOpen) {
+      trackRfqFormOpened({
+        listingId,
+        listingName: labName,
+        standard: preferredStandard,
+        industry: preferredIndustry,
+      });
+    }
+  }, [isOpen, listingId, labName, preferredStandard, preferredIndustry]);
+
   const industries = [
     'Oil & Gas',
     'Biopharma',
