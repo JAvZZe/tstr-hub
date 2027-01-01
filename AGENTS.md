@@ -1,4 +1,4 @@
-# AGENTS.md - Development Guidelines for TSTR.directory
+# AGENTS.md - Development Guidelines for TSTR Hub (tstrhub.com)
 
 ## 🚨 CRITICAL: MANDATORY FIRST STEP FOR ALL AGENTS
 
@@ -159,7 +159,7 @@ Before confirming any infrastructure-related task (Keys, URLs, Auth, Database), 
    - Infrastructure modifications
    - Content updates
    - Link changes
-   - Any successful change affecting tstr.directory
+   - Any successful change affecting tstrhub.com
 
 ### **Cleanup & Archiving Protocol (MANDATORY)**
 
@@ -177,7 +177,7 @@ To maintain a clean environment and reduce token clutter:
 - ✅ **VERSION BUMP** - Increment version number for each update
 - ✅ **TIMESTAMP** - Include date/time and agent attribution
 
-**This is the SINGLE SOURCE OF TRUTH for tstr.directory's current state, structure, and change history.**
+**This is the SINGLE SOURCE OF TRUTH for tstrhub.com's current state, structure, and change history.**
 
 **Failure to perform this audit is a breach of the Systems Thinking Protocol.**
 

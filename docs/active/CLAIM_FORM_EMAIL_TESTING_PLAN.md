@@ -9,11 +9,11 @@ The claim form email functionality has been implemented and requires user accept
 **Objective**: Verify users receive resume emails when saving claim drafts
 
 **Test Steps**:
-1. Navigate to `https://tstr.directory/claim`
+1. Navigate to `https://tstrhub.com/claim`
 2. Fill out partial claim form (name, email, company)
 3. Click "Save Draft" button
 4. Verify success message appears
-5. Check email inbox for "Resume Your TSTR.directory Claim" email
+5. Check email inbox for "Resume Your TSTR Hub (tstrhub.com) Claim" email
 6. Click resume link in email
 7. Verify form is pre-populated with saved data
 
@@ -28,11 +28,11 @@ The claim form email functionality has been implemented and requires user accept
 **Objective**: Verify users receive verification emails for claim submissions
 
 **Test Steps**:
-1. Navigate to `https://tstr.directory/claim`
+1. Navigate to `https://tstrhub.com/claim`
 2. Fill out complete claim form
 3. Click "Verify & Claim Profile" button
 4. Verify success message appears
-5. Check email inbox for "Verify Your TSTR.directory Claim" email
+5. Check email inbox for "Verify Your TSTR Hub (tstrhub.com) Claim" email
 6. Verify email contains 6-character verification code
 7. Note code expiration time (24 hours)
 
@@ -47,7 +47,7 @@ The claim form email functionality has been implemented and requires user accept
 **Objective**: Verify verification emails for logged-in users claiming existing listings
 
 **Test Steps**:
-1. Log in to account at `https://tstr.directory/login`
+1. Log in to account at `https://tstrhub.com/login`
 2. Navigate to an unclaimed listing page
 3. Click "Claim This Listing" button
 4. Verify success message appears
@@ -183,7 +183,7 @@ If critical issues are discovered after deployment:
 ### **Contact Information**
 - **Resend Account**: tstr.directory1@gmail.com
 - **API Key**: Configured in production environment
-- **Domain**: tstr.directory (verified with Cloudflare)
+- **Domain**: tstrhub.com (verified with Cloudflare)
 
 ### **Support Resources**
 - `CLAIM_FORM_EMAIL_ISSUES.md` - Original issue documentation

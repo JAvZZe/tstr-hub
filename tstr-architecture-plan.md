@@ -6,7 +6,7 @@
 The architecture balances internal flexibility with external rigidity. While a **Faceted Taxonomy (Tags)** handles database filtering, while **Dynamic SSR Landing Pages** capture long-tail SEO traffic. High-margin testing providers require **Standardized Trust Fields** (verified certifications) rather than pure templates. Standardization is the platform's protective moat.
 
 ### The "First Principles" Solution (Aggregate vs. Distribute)
-1. **Global Level (SSR PSEO):** Create programmatic pages for the *industry concept* (e.g., `tstr.directory/standards/iso-17025/texas`). These pages list *all* matching companies for maximum Information Gain.
+1. **Global Level (SSR PSEO):** Create programmatic pages for the *industry concept* (e.g., `tstrhub.com/standards/iso-17025/texas`). These pages list *all* matching companies for maximum Information Gain.
 2. **Company Level (Mega-Profiles):** A specific branch (e.g., SGS Houston) gets **ONE extremely comprehensive Profile Page** at `/company/[slug]`. Navigation uses anchor links (`#certifications`, `#equipment`). 
 3. **Group Level (Parent Brands):** Massive global groups (e.g., SGS) get a "Brand Aggregate Page" at `/group/[slug]`, consolidating global certifications and listing all local physical branches.
 

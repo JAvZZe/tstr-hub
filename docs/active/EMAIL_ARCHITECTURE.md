@@ -1,12 +1,12 @@
-# TSTR.directory Email Architecture
+# TSTR Hub (tstrhub.com) Email Architecture
 
 ## Email Providers Overview
 
 | Type | Provider | Domain/Subdomain | Free Tier | Status |
 |------|----------|------------------|-----------|--------|
-| **Transactional** | Resend | `adminfin.tstr.directory` | 3,000/mo | ✅ Active |
+| **Transactional** | Resend | `mail.tstrhub.com` | 3,000/mo | ✅ Active |
 | **Sales/Marketing** | SendPulse | *Separate domain (TBD)* | 15,000/mo | ⏳ Pending Setup |
-| **Receiving** | Cloudflare | `tstr.directory` | Unlimited | ✅ Active |
+| **Receiving** | Cloudflare | `tstrhub.com` | Unlimited | ✅ Active |
 
 ---
 
@@ -23,9 +23,9 @@
 **Configuration:**
 
 - API Key: `re_eYDmQ352_...` (in `.env`)
-- From Address: `noreply@adminfin.tstr.directory` (Verified)
+- From Address: `noreply@mail.tstrhub.com` (Verified)
 - Login: `tstr.directory1@gmail.com`
-- Subdomain: `adminfin.tstr.directory`
+- Subdomain: `mail.tstrhub.com`
 
 **Code Location:**
 
@@ -65,9 +65,9 @@
 
 **Configured Addresses:**
 
-- `sales@tstr.directory` → Sales inquiries
-- `support@tstr.directory` → General support
-- `admin@tstr.directory` → Administrative
+- `sales@tstrhub.com` → Sales inquiries
+- `support@tstrhub.com` → General support
+- `admin@tstrhub.com` → Administrative
 
 **Code Location:**
 

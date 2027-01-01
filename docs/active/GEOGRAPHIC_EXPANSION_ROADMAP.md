@@ -1,7 +1,7 @@
 # 🌍 GEOGRAPHIC EXPANSION ROADMAP
 
 ## Overview
-To scale TSTR.directory internationally, we are moving from a single-body approach (A2LA) to a **Multi-Body (AB) Aggregator Strategy**. This involves targeting regional cooperation bodies and national directories.
+To scale TSTR Hub (tstrhub.com) internationally, we are moving from a single-body approach (A2LA) to a **Multi-Body (AB) Aggregator Strategy**. This involves targeting regional cooperation bodies and national directories.
 
 ---
 

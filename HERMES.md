@@ -1,4 +1,4 @@
-# HERMES.md — Hermes Agent Operating Guide (TSTR.directory)
+# HERMES.md — Hermes Agent Operating Guide (TSTR Hub / tstrhub.com)
 
 > Scoped for **Hermes**. Loaded when Hermes works in `ACTIVE_PROJECTS/tstr-site-working`.
 > TSTR is a **nested, independent git repo** (own remote `github.com/JAvZZe/tstr-site.git`).
@@ -6,7 +6,7 @@
 
 ## Project shape
 - B2B testing-services directory. Astro + React + Tailwind frontend; Python scrapers on OCI; Supabase Postgres; Cloudflare Pages deploy.
-- Frontend: `web/tstr-frontend/` · Scrapers: `web/tstr-automation/` · Live: `https://tstr.directory`
+- Frontend: `web/tstr-frontend/` · Scrapers: `web/tstr-automation/` · Live: `https://tstrhub.com`
 - **This folder is git-ignored at the AI_PROJECTS_SPACE root** — it has its OWN git history. Commit/push here, not in root.
 
 ## Hermes capabilities mapped

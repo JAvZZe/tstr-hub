@@ -1,7 +1,7 @@
-# TSTR.directory - Global Testing Laboratory Directory
+# TSTR Hub (tstrhub.com) - Global Testing Laboratory Directory
 
 **Status**: 🟡 Site Live, API Configuration Needed
-**URL**: https://tstr.directory
+**URL**: https://tstrhub.com
 **Repository**: https://github.com/JAvZZe/tstr-site.git  
 **Last Updated**: 2025-10-15 17:00 UTC
 
@@ -81,7 +81,7 @@ web/
 
 ## ✅ What's Working
 
-1. **Site Live**: https://tstr.directory (DNS, SSL, CDN)
+1. **Site Live**: https://tstrhub.com (DNS, SSL, CDN)
 2. **GitHub**: Push/pull working, auto-deploy configured
 3. **Database**: Schema created, 20 listings imported
 4. **Python**: All dependencies installed

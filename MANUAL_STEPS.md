@@ -44,9 +44,9 @@ The new dynamic routes (`/company`, `/group`, and the specialized PSEO routes) n
 
 ### Step 4: Verification Checklist
 Once deployed, verify the following URLs on your live site:
-1. **Group Page**: `https://tstr.directory/group/sgs` (Verify it shows branches).
-2. **Company Page**: `https://tstr.directory/company/[any-slug]` (Verify the compliance matrix table).
-3. **PSEO Intersection**: `https://tstr.directory/hydrogen-testing/ISO-17025/global` (Verify it filters correctly).
+1. **Group Page**: `https://tstrhub.com/group/sgs` (Verify it shows branches).
+2. **Company Page**: `https://tstrhub.com/company/[any-slug]` (Verify the compliance matrix table).
+3. **PSEO Intersection**: `https://tstrhub.com/hydrogen-testing/ISO-17025/global` (Verify it filters correctly).
 4. **Trust Badges**: Ensure the "🛡️ TSTR Verified" badge appears only on labs where you have manually set `verified = true` in the DB.
 
 ---

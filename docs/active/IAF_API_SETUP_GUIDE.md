@@ -1,12 +1,12 @@
-# IAF CertSearch API Setup Guide for TSTR.directory
+# IAF CertSearch API Setup Guide for TSTR Hub (tstrhub.com)
 
 ## 🚨 Important: Free Tier Limitations
 
-The IAF CertSearch API **Free tier ($0/month, 3 credits/month)** is **insufficient for production use** with TSTR.directory's ~700+ listings.
+The IAF CertSearch API **Free tier ($0/month, 3 credits/month)** is **insufficient for production use** with TSTR Hub (tstrhub.com)'s ~700+ listings.
 
 ### Why Free Tier Won't Work:
 - **3 credits/month** = Only 3 company verifications per month
-- TSTR.directory has **700+ active listings** requiring verification
+- TSTR Hub (tstrhub.com) has **700+ active listings** requiring verification
 - At free tier rate, it would take **~19+ years** to verify all listings once
 - No practical way to keep verifications current with new/expiring certifications
 
@@ -46,7 +46,7 @@ The IAF CertSearch API **Free tier ($0/month, 3 credits/month)** is **insufficie
 - **Copy the key immediately** (you won't see it again!)
 - Store it securely - treat it like a password
 
-### 4. Configure TSTR.directory
+### 4. Configure TSTR Hub (tstrhub.com)
 #### Option A: Environment Variable (Recommended)
 ```bash
 # In your shell or deployment configuration:
@@ -161,7 +161,7 @@ If adding 50 new listings/month:
 
 - **IAF CertSearch Support**: Contact via website dashboard
 - **API Documentation**: Available in IAF developer portal (when available)
-- **TSTR.directory**: Monitor enrichment_cron.log for verification activity
+- **TSTR Hub (tstrhub.com)**: Monitor enrichment_cron.log for verification activity
 - **Community**: Check IAF forums for best practices
 
 ## 💰 Cost Justification

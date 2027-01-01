@@ -1,6 +1,6 @@
-# TSTR.md - AI Agent Context for TSTR.directory Project
+# TSTR.md - AI Agent Context for TSTR Hub (tstrhub.com) Project
 
-> **Purpose**: Instructions for AI agents (Claude, Gemini, etc.) working on TSTR.directory
+> **Purpose**: Instructions for AI agents (Claude, Gemini, etc.) working on TSTR Hub (tstrhub.com)
 > **Last Updated**: 2026-02-11
 > **Read This**: Every new session, before making changes
 
@@ -8,11 +8,11 @@
 
 ## Project Overview
 
-**TSTR.directory** - Global niche directory for Testing Services & Products serving specialized, high-margin industries (Oil & Gas, Environmental, Materials Testing, Pharmaceuticals, etc.).
+**TSTR Hub (tstrhub.com)** - Global niche directory for Testing Services & Products serving specialized, high-margin industries (Oil & Gas, Environmental, Materials Testing, Pharmaceuticals, etc.).
 
 **Business Model**: B2B directory + lead generation for testing laboratories seeking clients in specialized sectors.
 
-**Status**: Production - 194 listings deployed, scrapers active on OCI and locally, frontend LIVE at <https://tstr.directory>
+**Status**: Production - 194 listings deployed, scrapers active on OCI and locally, frontend LIVE at <https://tstrhub.com>
 
 **Strategic Focus (Q4 2025 - Q1 2026)**: Hydrogen Infrastructure Testing + Biotech/Pharma/Life Sciences
 
@@ -54,7 +54,7 @@ cat PROJECT_STATUS.md
    - Infrastructure modifications
    - Content updates
    - Link changes
-   - Any successful change affecting tstr.directory
+   - Any successful change affecting tstrhub.com
 
 ### **Protocol Requirements**
 
@@ -64,7 +64,7 @@ cat PROJECT_STATUS.md
 - ✅ **VERSION BUMP** - Increment version number for each update
 - ✅ **TIMESTAMP** - Include date/time and agent attribution
 
-**This is the SINGLE SOURCE OF TRUTH for tstr.directory's current state, structure, and change history.**
+**This is the SINGLE SOURCE OF TRUTH for tstrhub.com's current state, structure, and change history.**
 
 ### **Cleanup & Archiving Protocol (MANDATORY)**
 
@@ -84,7 +84,7 @@ To maintain a clean environment and reduce token clutter:
 - Astro 5.14.4 + React 18.3.1 + Tailwind CSS
 - Location: `web/tstr-frontend/`
 - Target: Cloudflare Pages (free tier)
-- Status: ✅ LIVE at <https://tstr.directory>
+- Status: ✅ LIVE at <https://tstrhub.com>
 
 **Scrapers** (ACTIVE in production):
 
@@ -469,7 +469,7 @@ When starting a new session:
 ## References
 
 - **GitHub Repo**: <https://github.com/JAvZZe/tstr-site.git>
-- **Live Site**: <https://tstr.directory> (when deployed)
+- **Live Site**: <https://tstrhub.com> (when deployed)
 - **Supabase Dashboard**: <https://supabase.com/dashboard/project/haimjeaetrsaauitrhfy>
 - **Cloudflare Pages**: (To be configured)
 - **Technical Docs**: See `docs/` folder

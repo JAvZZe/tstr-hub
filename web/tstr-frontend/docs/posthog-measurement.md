@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Distinguish zero traffic from unrecorded traffic by instrumenting listing views and the RFQ (request-for-quote) funnel on tstr.directory.
+Distinguish zero traffic from unrecorded traffic by instrumenting listing views and the RFQ (request-for-quote) funnel on tstrhub.com.
 
 ## Events
 

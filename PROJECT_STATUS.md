@@ -1,22 +1,21 @@
-# TSTR.DIRECTORY - PROJECT STATUS
+# TSTRHUB.COM - PROJECT STATUS
 
 > **SINGLE SOURCE OF TRUTH** for agents. Prefer this file over chat memory.
-> **Last Updated**: 2026-12-28 16:26 UTC
+> **Last Updated**: 2026-12-31 21:07 UTC
 > **Updated By**: javz74
-> **Live**: https://tstr.directory responds 200. Debug `/api/debug-env` and `/api/debug-full` return 404.
+> **Live**: https://tstrhub.com (migrated from `tstr.directory` in `b83363f` and `dddbb09`). Debug `/api/debug-env` and `/api/debug-full` return 404.
 > **Strategy flag**: IAF CertSearch **DEFERRED** until first client payment (stub client, no key, no $499 plan).
-> **Repo flag**: `main` is **4 commits ahead of origin/main** (local tip not on GitHub; includes this status ledger). Dirty tree still has real uncommitted work (notably `ai-search.ts`). Do not blind-commit.
+> **Repo flag**: Pushing PostHog instrumentation (`3d0a3cc`, `5eefc37`, `ContactLabModal.tsx`) and `tstrhub.com` doc updates to `origin/main`.
 
 ---
 
 ## Do next (ordered)
 
-1. **Decide fate of the 4 unpushed commits** (push, PR, or reset). Until then Cloudflare will not build this tip.
-2. **Finish or discard the uncommitted `ai-search.ts` anon-key change**. HEAD and `origin/main` still use `SUPABASE_SERVICE_ROLE_KEY`. Working tree swaps to `PUBLIC_SUPABASE_ANON_KEY`. That fix is **not** in any commit yet (commit message on `65bd86c` claims it; the file list does not include it).
-3. **Triage ~50 modified files** outside `_ARCHIVE/` (mostly Ubuntu-26 path/doc string churn). Keep real code separate from path noise.
-4. **Credential rotation** still open per older security docs. Live debug exposure is contained. Checklist: `docs/active/SECRET_ROTATION_CHECKLIST.md` (and `docs/active/LIVE_CREDENTIAL_EXPOSURE_REMEDIATION_PLAN.md`). Re-count GitHub secret-scanning alerts before treating “19” as current.
-5. **AdSense**: docs still say waiting since 2025-10-29. Check the Google account; update or archive `docs/active/ADSENSE_APPROVAL_WAITING.md`.
-6. **IAF work**: do not start until a paying client exists.
+1. **Secret rotation** still open. Checklist: `docs/active/SECRET_ROTATION_CHECKLIST.md` (and `docs/active/LIVE_CREDENTIAL_EXPOSURE_REMEDIATION_PLAN.md`). Re-count GitHub secret-scanning alerts with `gh` before treating "19" as current.
+2. **Sync agent skill files** (`agents/tstr-*.md` and `~/.hermes/profiles/tstr-hub_pm/skills/tstr-*/SKILL.md`) from `tstr.directory` to `tstrhub.com` once approved.
+3. **AdSense**: docs still say waiting since 2025-10-29. Check the Google account; update or archive `docs/active/ADSENSE_APPROVAL_WAITING.md`.
+4. **Verify `ai-search.ts` key hygiene**: confirm whether `web/tstr-frontend/src/pages/api/ai-search.ts` still uses `SUPABASE_SERVICE_ROLE_KEY` or anon key.
+5. **IAF work**: do not start until a paying client exists.
 
 ---
 
@@ -64,7 +63,7 @@ Real code in that tip vs origin: Europe PSEO page, hydrogen scraper skeleton, pl
 
 | Field | Value |
 |-------|-------|
-| Name | TSTR.directory |
+| Name | TSTR Hub (tstrhub.com) |
 | Type | Testing services directory |
 | Stack | Astro 5.x + React 18 + Supabase + Python scrapers |
 | Deploy | Cloudflare Pages (frontend) + OCI (scrapers) |
@@ -110,7 +109,7 @@ Paused until first subscription payment. No API key. No plan purchased. Client s
 
 ## Links
 
-- Live: https://tstr.directory
+- Live: https://tstrhub.com (legacy: `tstr.directory`)
 - GitHub: https://github.com/JAvZZe/tstr-site
 - Supabase: https://haimjeaetrsaauitrhfy.supabase.co
 
@@ -118,5 +117,6 @@ Paused until first subscription payment. No API key. No plan purchased. Client s
 
 ## Changelog
 
+- **v2.6.7 (2026-12-30)**: Updated active project docs from `tstr.directory` to `tstrhub.com` following the frontend and email migration (`b83363f`, `dddbb09`). Kept DB lookup tags (`TSTR.directory`) and historical logs/archives unchanged.
 - **v2.6.6 (2026-10-10)**: Critique pass. Fixed false claim that `ai-search` anon-key landed in `65bd86c`. Separated verified git facts from aspirational commit messages. Replaced missing `CREDENTIAL_ROTATION_RUNBOOK.md` pointer. Softened unverified “19 alerts” count. Collapsed history into actionable “Do next”.
 - **v2.6.5 (2026-10-10)**: First refresh after stale Oct 4 ledger (overnight PASS streak, unpushed list, listing count).

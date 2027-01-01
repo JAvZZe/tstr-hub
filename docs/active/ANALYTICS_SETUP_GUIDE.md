@@ -11,12 +11,12 @@
 
 **Recommendation: Cloudflare Web Analytics.**
 
-Why it's the right pick for TSTR.directory:
+Why it's the right pick for TSTR Hub (tstrhub.com):
 
 | Reason | Detail |
 |--------|--------|
 | **Free forever** | No trial, no traffic limit, no credit card. |
-| **Already in your account** | Your site (`tstr.directory`) is hosted on Cloudflare Pages. Web Analytics is a built-in Cloudflare feature — no new signup. |
+| **Already in your account** | Your site (`tstrhub.com`) is hosted on Cloudflare Pages. Web Analytics is a built-in Cloudflare feature — no new signup. |
 | **Privacy-first (cookieless)** | It does NOT use cookies and does NOT collect personal data. Under GDPR this means you generally do **not** need a consent banner for it (your existing banner already covers the Apollo tracker). |
 | **2-minute setup** | One toggle in the dashboard. |
 | **Works with your deploy** | Cloudflare auto-injects the tracking script — nothing to change in the code. |
@@ -35,13 +35,13 @@ For now: **use Cloudflare Web Analytics.** It costs $0 and is already yours.
 2. On the left menu, click **Analytics & Logs**.
 3. Click **Web Analytics**.
 4. Click **+ Add a site** (or "Create a Web Analytics site").
-5. Enter your domain: `tstr.directory`
+5. Enter your domain: `tstrhub.com`
 6. Click **Add site / Start**.
 7. Cloudflare will say the site is already proxied (orange-clouded) — that's expected.
    It will confirm **"Your site is being tracked"** within a minute or two.
 8. Done. No script tag to copy, no code to deploy.
 
-> **Why no code change?** Because `tstr.directory` already runs through Cloudflare,
+> **Why no code change?** Because `tstrhub.com` already runs through Cloudflare,
 > Cloudflare automatically attaches its analytics beacon to every page. The website
 > code we already shipped (the cookie banner + consent logic) stays in place and
 > continues to gate the Apollo tracker.
@@ -50,15 +50,15 @@ For now: **use Cloudflare Web Analytics.** It costs $0 and is already yours.
 
 ## 3. Check it's working (verify, don't assume)
 
-1. In the Cloudflare dashboard, go to **Analytics & Logs → Web Analytics → tstr.directory**.
-2. Wait ~24 hours (or generate a visit: open `https://tstr.directory` in a private/incognito window and click around).
+1. In the Cloudflare dashboard, go to **Analytics & Logs → Web Analytics → tstrhub.com**.
+2. Wait ~24 hours (or generate a visit: open `https://tstrhub.com` in a private/incognito window and click around).
 3. You should see:
    - **Page views** and **visits** climbing.
    - **Top pages** (e.g. `/`, `/browse`, a standards page).
    - **Countries** and **referrers** (Google, direct, etc.).
 
 If the numbers stay at 0 after 24h, re-check step 2 (the domain must be the one
-Cloudflare proxies, and the orange cloud must be on for `tstr.directory` in **DNS**).
+Cloudflare proxies, and the orange cloud must be on for `tstrhub.com` in **DNS**).
 
 ---
 
@@ -79,7 +79,7 @@ env var is only for a Plausible/Umami/Fathom style provider (see section 5).
 
 If you ever prefer Umami/Plausible/Fathom:
 
-1. Sign up / self-host and get your **data-domain** (e.g. `tstr.directory` for Umami,
+1. Sign up / self-host and get your **data-domain** (e.g. `tstrhub.com` for Umami,
    or your Plausible subdomain).
 2. In **Cloudflare Pages → tstr-hub → Settings → Environment variables**, add:
    - **Production:** `PUBLIC_ANALYTICS_ID` = your data-domain

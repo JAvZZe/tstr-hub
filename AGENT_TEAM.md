@@ -1,6 +1,6 @@
 # TSTR Agent Team — Roles, Process & Collaboration
 
-This document defines the **roles** that operate on the TSTR.directory project,
+This document defines the **roles** that operate on the TSTR Hub (tstrhub.com) project,
 the **process** each follows, and **how they work together**. It is
 harness-neutral: an agent can be Claude, Codex, Gemini, Qwen, the Hermes
 Agent, or any CLI tool. The role matters, not the name. This file is the

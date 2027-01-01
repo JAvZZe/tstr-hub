@@ -1,7 +1,7 @@
-# START HERE - TSTR.directory Project
+# START HERE - TSTR Hub (tstrhub.com) Project
 
 **Project**: Global testing laboratory directory (Oil & Gas, Environmental, Materials Testing, etc.)
-**Status**: Production - scrapers on OCI, frontend LIVE at https://tstr.directory
+**Status**: Production - scrapers on OCI, frontend LIVE at https://tstrhub.com
 **Location**: `/home/alber-ai/tstr-site-working`
 
 ---
@@ -76,7 +76,7 @@ cd "/run/media/alber-ai/AI_DATA/AI_PROJECTS_SPACE" && ./bootstrap_global.sh
 **Scrapers** (Active on OCI):
 - Location: OCI instance 84.8.139.90 at `~/tstr-scraper/`
 - Scheduler: Cron daily at 2 AM GMT
-- Status: ✅ Working (700+ listings live; see tstr.directory/sitemap.xml)
+- Status: ✅ Working (700+ listings live; see tstrhub.com/sitemap.xml)
 
 **Frontend** (Not deployed):
 - Location: `web/tstr-frontend/`

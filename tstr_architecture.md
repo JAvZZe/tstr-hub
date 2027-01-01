@@ -11,7 +11,7 @@ tstr-architecture-plan.md
     7
     8 ### The "First Principles" Solution (Aggregate vs. Distribute)
     9 To avoid Google's "doorway page" penalty from thousands of thin-content local pages:
-   10 1. **Global Level (SSR PSEO):** Create programmatic pages for the *industry concept* (e.g., `tstr.directory/standards/iso-17025/texas`). These pages list
+   10 1. **Global Level (SSR PSEO):** Create programmatic pages for the *industry concept* (e.g., `tstrhub.com/standards/iso-17025/texas`). These pages list
       *all* matching companies for maximum Information Gain.
    11 2. **Company Level (Mega-Profiles):** A specific branch (e.g., SGS Houston) gets **ONE extremely comprehensive Profile Page** at `/company/[slug]`.
       Navigation uses anchor links (`#certifications`, `#equipment`). 

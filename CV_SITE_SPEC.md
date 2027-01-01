@@ -1,4 +1,4 @@
-# CV/Resume Site on TSTR.directory - Project Specification
+# CV/Resume Site on TSTR Hub (tstrhub.com) - Project Specification
 
 ## Architecture Decision: Option A (New Route in Existing Frontend)
 
@@ -10,8 +10,8 @@
 - Can split to separate project later if needed
 
 **Subdomain Strategy**: 
-- Primary: `cv.tstr.directory` → maps to `/cv` route via Cloudflare Pages custom domain + rewrite rules
-- Alternative: `al.tstr.directory` (if preferred by user)
+- Primary: `cv.tstrhub.com` → maps to `/cv` route via Cloudflare Pages custom domain + rewrite rules
+- Alternative: `al.tstrhub.com` (if preferred by user)
 
 ---
 
@@ -39,7 +39,7 @@ Skills:
   - Market Intelligence
   - Network Building
 Projects:
-  - TSTR.directory
+  - TSTR Hub (tstrhub.com)
   - Crescent Meridian
   - Commodity Deals Portfolio
   - Contact Network
@@ -58,9 +58,9 @@ Contact: Low-friction form (interest selection + email)
 - Honeypot protection (existing pattern)
 
 ### 5. Cloudflare Pages Subdomain Setup
-1. Add custom domain `cv.tstr.directory` in Cloudflare Pages dashboard
+1. Add custom domain `cv.tstrhub.com` in Cloudflare Pages dashboard
 2. Configure DNS: CNAME `cv` → `<project>.pages.dev`
-3. Use Cloudflare Workers rewrite rule or Bulk Redirects to map `cv.tstr.directory/*` → `tstr.directory/cv*`
+3. Use Cloudflare Workers rewrite rule or Bulk Redirects to map `cv.tstrhub.com/*` → `tstrhub.com/cv*`
 4. Or: Use separate Pages project with same repo, different build output (Option B fallback)
 
 ---

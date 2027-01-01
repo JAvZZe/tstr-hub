@@ -97,7 +97,7 @@ the project (you can't easily tell which is which, and rotating all is safer tha
 1. Open **https://console.cloud.google.com** → your project → **APIs & Services → Credentials**.
 2. For each **API key** listed: click it → **DELETE** (or **Regenerate key** if you want to
    keep the same restriction profile). Prefer recreate-with-restrictions:
-   - Browser/Maps keys → restrict by **HTTP referrer** (`https://tstr.directory/*`).
+   - Browser/Maps keys → restrict by **HTTP referrer** (`https://tstrhub.com/*`).
    - Backend/Gemini keys → restrict by **IP** (the OCI scraper egress IP) and to required APIs only.
 3. Copy each NEW key.
 4. Paste into surfaces (match the variable name from the code: `PUBLIC_GOOGLE_MAPS_API_KEY`,

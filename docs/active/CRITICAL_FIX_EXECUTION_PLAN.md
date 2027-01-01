@@ -1,7 +1,7 @@
 # Critical Fix Execution Plan
 
 Date: 2026-06-01
-Project: TSTR.directory (`tstr-site-working`)
+Project: TSTR Hub (tstrhub.com) (`tstr-site-working`)
 Audience: implementation agent
 
 ## Executive Decision

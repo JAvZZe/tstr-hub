@@ -3,13 +3,13 @@
 > **Owner**: Codex strategic lead
 > **Created**: 2026-05-04
 > **Status**: Active execution plan
-> **Goal**: Move TSTR.directory closer to revenue by increasing buyer RFQs, lab profile claims, and listing trust density.
+> **Goal**: Move TSTR Hub (tstrhub.com) closer to revenue by increasing buyer RFQs, lab profile claims, and listing trust density.
 
 ---
 
 ## Strategic Thesis
 
-TSTR.directory is no longer just a generic testing directory. It has three monetizable assets:
+TSTR Hub (tstrhub.com) is no longer just a generic testing directory. It has three monetizable assets:
 
 1. **High-intent search pages** for standards, industries, and regions.
 2. **Sparse but growing listings** that can become procurement-grade profiles.

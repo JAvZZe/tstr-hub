@@ -1,4 +1,4 @@
-# TSTR.DIRECTORY - IMPLEMENTATION PROJECT PLAN
+# TSTRHUB.COM - IMPLEMENTATION PROJECT PLAN
 
 ## 🏗️ Phase: Niche Localization & Trust Architecture
 
@@ -59,7 +59,7 @@ Transition the directory to a dynamic SSR-based PSEO system with a 3-tier trust 
 - **IAF API Integration**: [IAF_API_INTEGRATION_PLAN.md](./docs/active/IAF_API_INTEGRATION_PLAN.md)
 
 ### 🎯 Objective
-Scale TSTR.directory to international markets (Europe, Middle East, Asia) using a combination of API-first (IAF CertSearch) and regional scrapers.
+Scale TSTR Hub (tstrhub.com) to international markets (Europe, Middle East, Asia) using a combination of API-first (IAF CertSearch) and regional scrapers.
 
 ---
 
