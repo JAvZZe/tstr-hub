@@ -5,8 +5,8 @@
 ## 1. Prerequisites (User Action Required)
 Before the AI agent can execute the switch, YOU (the User) must provide the following from the **PayPal Developer Dashboard (Live Mode)**:
 
-1.  **Client ID** (Live) : AfuakLhKAegLft9ZWgjQQL4vy-2t8wl-Y03UCJqnsnlSNmeKaGqgXXM4ouFMM3ntn26JiZY-J7pPSZW5
-2.  **Client Secret** (Live) :  EP3GD2DzpsrPJBle7DjoTmlOkuwHg8fqfoePt2ZDCEMtBvGhQcHdxcEBh8iMtNZXwLIOx_ywaB-qgkUh
+1.  **Client ID** (Live) : [REDACTED]
+2.  **Client Secret** (Live) : [REDACTED]
 3.  **Webhook ID** (Live)
     *   Create a NEW Webhook in Live mode.
     *   URL: `https://haimjeaetrsaauitrhfy.supabase.co/functions/v1/paypal-webhook` : Done, active

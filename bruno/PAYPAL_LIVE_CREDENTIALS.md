@@ -6,5 +6,5 @@ Keep them here for when we switch `PAYPAL_MODE` to `live`.
 
 | Key | Value |
 | :--- | :--- |
-| **Client ID** | `AfuakLhKAegLft9ZWgjQQL4vy-2t8wl-Y03UCJqnsnlSNmeKaGqgXXM4ouFMM3ntn26JiZY-J7pPSZW5` |
-| **Secret** | `EP3GD2DzpsrPJBle7DjoTmlOkuwHg8fqfoePt2ZDCEMtBvGhQcHdxcEBh8iMtNZXwLIOx_ywaB-qgkUh` |
+| **Client ID** | `[REDACTED - store in PayPal dashboard / env vars only]` |
+| **Secret** | `[REDACTED - rotate in PayPal dashboard / env vars only]` |

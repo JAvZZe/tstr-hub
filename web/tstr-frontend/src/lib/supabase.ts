@@ -10,9 +10,7 @@ const supabaseUrl = (
 // The service role key is only used at build time and doesn't get exposed to clients
 // For CSR (Client Side Rendering), would use anon key instead
 const supabaseKey = (
-  import.meta.env.SUPABASE_SERVICE_ROLE_KEY ||
-  import.meta.env.PUBLIC_SUPABASE_SERVICE_ROLE_KEY ||
-  import.meta.env.PUBLIC_SUPABASE_ANON_KEY
+  import.meta.env.SUPABASE_SERVICE_ROLE_KEY || import.meta.env.PUBLIC_SUPABASE_ANON_KEY
 )?.trim();
 
 if (!supabaseKey) {
@@ -20,7 +18,7 @@ if (!supabaseKey) {
   throw new Error('Supabase configuration error: Missing API Key');
 }
 
-if (import.meta.env.SUPABASE_SERVICE_ROLE_KEY || import.meta.env.PUBLIC_SUPABASE_SERVICE_ROLE_KEY) {
+if (import.meta.env.SUPABASE_SERVICE_ROLE_KEY) {
   console.log('Using service role key for Supabase client');
 } else {
   console.log('Using public anon key for Supabase client');

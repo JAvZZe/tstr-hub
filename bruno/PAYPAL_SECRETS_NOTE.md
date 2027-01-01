@@ -3,10 +3,10 @@
 The user provided the following PayPal credentials for the direct TSTR integration:
 
 **Client ID:**
-`AfuakLhKAegLft9ZWgjQQL4vy-2t8wl-Y03UCJqnsnlSNmeKaGqgXXM4ouFMM3ntn26JiZY-J7pPSZW5`
+`[REDACTED - store in PayPal dashboard / env vars only]`
 
 **Secret Key:**
-`EP3GD2DzpsrPJBle7DjoTmlOkuwHg8fqfoePt2ZDCEMtBvGhQcHdxcEBh8iMtNZXwLIOx_ywaB-qgkUh`
+`[REDACTED - rotate in PayPal dashboard / env vars only]`
 
 **Webhook ID:**
 `4J8319347H509423J`
